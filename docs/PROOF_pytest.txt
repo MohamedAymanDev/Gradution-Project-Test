@@ -1,0 +1,23 @@
+PROOF: the test suite, run on 11 December 2026
+==============================================
+
+Command:
+    python3 -m pytest tests/p1_agents backend/tests evaluation/tests -q
+
+Output (last lines):
+    84 passed, 1 warning in 0.73s
+
+Breakdown:
+    33  tests/p1_agents   (25 original + 8 in test_langgraph_executor.py, added with T7)
+    37  backend/tests
+    14  evaluation/tests
+    --
+    84  total, 0 failed
+
+Python 3.10.12, Linux. The heavy extras (paddleocr, sentence-transformers,
+langchain providers) were not needed: their imports are lazy, so the suite runs
+without them. The only extras installed to run it were fastapi, uvicorn, httpx,
+sqlalchemy, python-dotenv, python-multipart, PyJWT, passlib and bcrypt.
+
+The single warning is a DeprecationWarning from fastapi's own telemetry module,
+not from this tree.

@@ -1,0 +1,20 @@
+1. contract email
+   kind: contract_update | confidence: 0.95
+   routed to: Hala Mansour <hala.mansour@agentica.com> | status: routed
+   summary: Hello, the shipment for purchase order 4471 arrives on 2026-12-20. Matched to contract CT-2026-114 (Nile Logistics LLC), owner Hala Mansour. Date mentioned: 2026-12-20. Amount mentioned: 12,400.00 USD.
+   facts: {"contract_reference": "CT-2026-114", "date": "2026-12-20", "amount": 12400.0, "currency": "USD"}
+2. timeline and dashboard
+   events on the timeline: 1 | kinds: ['contract_update']
+   dashboard: {"events": 1, "pending_reviews": 0, "documents": 0}
+3. qualified CV
+   status: routed | AMR HASSAN applied for Junior Backend Engineer. Skill coverage 100%.
+   screening: {"requisition_id": "11cb8315-a4f6-4b9a-b384-e0b4493e713d", "title": "Junior Backend Engineer", "score": 1.0, "missing": [], "qualified": true}
+4. weak CV
+   status: screened_out | MONA SALEM applied for Data Analyst. Skill coverage 20%; missing SQL, Pandas, Power BI, Statistics. Screened out: below the hiring bar.
+   shortlist: [('AMR HASSAN', 1.0)]
+   recorded (incl. screened out): [('AMR HASSAN', 1.0, True), ('MONA SALEM', 0.2, False)]
+5. record search (index hit joined back to the row)
+   0.383  record/events  Delivery update for contract CT-2026-114
+   0.366  record/contracts  CT-2026-114
+   0.052  record/candidates  AMR HASSAN
+proof finished

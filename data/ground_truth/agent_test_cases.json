@@ -1,0 +1,102 @@
+[
+  {
+    "input": "Invoice INV-1001 from ABC Supplies, total 25,000 EGP, due 2026-10-12",
+    "expected_agent": "finance",
+    "kind": "invoice"
+  },
+  {
+    "input": "فاتورة رقم 77 من شركة النيل المبلغ الإجمالي 12,450 جنيه",
+    "expected_agent": "finance",
+    "kind": "invoice"
+  },
+  {
+    "input": "Tax invoice, subtotal 800.00, VAT 14%, total 912.00",
+    "expected_agent": "finance",
+    "kind": "invoice"
+  },
+  {
+    "input": "Payment due in 30 days. Invoice number 5521. Amount payable 3,200 USD",
+    "expected_agent": "finance",
+    "kind": "invoice"
+  },
+  {
+    "input": "Curriculum vitae. Name: Sara Ali. Experience: 5 years Python developer. Skills: SQL, Docker",
+    "expected_agent": "hr",
+    "kind": "resume"
+  },
+  {
+    "input": "السيرة الذاتية: أحمد حسن، خبرة 3 سنوات في المحاسبة، بكالوريوس تجارة",
+    "expected_agent": "hr",
+    "kind": "resume"
+  },
+  {
+    "input": "Resume - John Smith - Education: BSc Computer Science - Work experience: 2 years",
+    "expected_agent": "hr",
+    "kind": "resume"
+  },
+  {
+    "input": "CV of Mona Adel, HR specialist, skills: recruitment, payroll",
+    "expected_agent": "hr",
+    "kind": "resume"
+  },
+  {
+    "input": "Subject: Refund request. Hi, my order arrived damaged and I want my money back",
+    "expected_agent": "email",
+    "kind": "email"
+  },
+  {
+    "input": "Subject: كيف أعيد ضبط كلمة المرور؟ لا أستطيع تسجيل الدخول",
+    "expected_agent": "email",
+    "kind": "email"
+  },
+  {
+    "input": "Dear support, the app crashes when I open the report page. Please help urgently",
+    "expected_agent": "email",
+    "kind": "email"
+  },
+  {
+    "input": "Subject: Meeting tomorrow. Can we move the call to 3pm?",
+    "expected_agent": "email",
+    "kind": "email"
+  },
+  {
+    "input": "How many annual leave days does a new employee get?",
+    "expected_agent": "hr",
+    "kind": "question"
+  },
+  {
+    "input": "ما هي سياسة الإجازات المرضية؟",
+    "expected_agent": "hr",
+    "kind": "question"
+  },
+  {
+    "input": "What is the approval limit for expense reports?",
+    "expected_agent": "finance",
+    "kind": "question"
+  },
+  {
+    "input": "ما هي مدة سداد الفواتير للموردين؟",
+    "expected_agent": "finance",
+    "kind": "question"
+  },
+  {
+    "input": "asdf qwer zxcv 12345 !!!",
+    "expected_agent": "supervisor",
+    "kind": "garbage"
+  },
+  {
+    "input": "lorem ipsum dolor sit amet",
+    "expected_agent": "supervisor",
+    "kind": "garbage"
+  },
+  {
+    "input": "؟؟؟؟ ببب ققق",
+    "expected_agent": "supervisor",
+    "kind": "garbage"
+  },
+  {
+    "input": "xxxxxxxxxxxxxxxx",
+    "expected_agent": "supervisor",
+    "kind": "garbage"
+  }
+]

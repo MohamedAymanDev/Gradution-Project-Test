@@ -1,0 +1,14 @@
+[
+  {
+    "query": "How many annual leave days does a new employee get?",
+    "expected_doc": "hr_leave_policy.pdf",
+    "lang": "en",
+    "domain": "hr"
+  },
+  {
+    "query": "ما هي مدة سداد الفواتير للموردين؟",
+    "expected_doc": "finance_payment_terms.pdf",
+    "lang": "ar",
+    "domain": "finance"
+  }
+]

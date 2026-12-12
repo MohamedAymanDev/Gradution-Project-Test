@@ -1,0 +1,1085 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "$extensions": {
+    "com.agentica": {
+      "name": "Agentica Design System Tokens",
+      "platform": "Agentica — Multi-Agent AI Enterprise Platform",
+      "version": "1.2.0",
+      "status": "approved-v1.2.0-phase1-locked",
+      "dtcgFormat": "W3C Design Tokens Community Group ($value / $type)",
+      "accessibilityTarget": "WCAG 2.2 Level AA",
+      "lastUpdated": "2026-11-27",
+      "themeScope": "light-workspace-dark-sidebar-v1",
+      "directionality": "ltr-english-with-arabic-mixed-content-and-rtl-ready-logical-css",
+      "arabicMixedContentFallback": "IBM Plex Sans Arabic (@fontsource/ibm-plex-sans-arabic; letter-spacing: 0 required for Arabic runs)",
+      "cssMappingPolicy": {
+        "cssVariablesEmitted": 96,
+        "cssGroups": [
+          "color (79 tokens -> --ag-color-*)",
+          "typography.fontFamily (3 tokens -> --ag-font-*)",
+          "borderRadius.xs..xl (5 tokens -> --ag-radius-*)",
+          "elevation.xs..lg (4 tokens -> --ag-shadow-*)",
+          "motion.duration (5 tokens -> --ag-motion-duration-*)"
+        ],
+        "nonCssTokenGroups": [
+          "typography.scale (21 DTCG composite typography presets -> utility classes / components)",
+          "spacing (13 tokens -> native Tailwind 4px spacing scale)",
+          "layout (10 tokens incl. headerTabletHeight 60px -> Tailwind layout spacing & shell constants)",
+          "borderRadius.none & full (2 tokens -> Tailwind rounded-none / rounded-full)",
+          "borderWidth (3 tokens -> Tailwind border widths)",
+          "elevation.none (1 token -> Tailwind shadow-none)",
+          "zIndex (7 tokens -> Tailwind z-* scale)",
+          "motion.easing (3 cubicBezier arrays -> Framer Motion TS constants in src/lib/motion.ts)",
+          "breakpoints (5 tokens -> native Tailwind responsive breakpoints)"
+        ],
+        "totalLeafValueTokens": 140,
+        "nonCssLeafValueTokens": 44
+      }
+    }
+  },
+  "color": {
+    "brand": {
+      "navy": {
+        "950": {
+          "$value": "#07152F",
+          "$type": "color",
+          "$description": "Midnight Navy pressed/active button state (18.14:1 with white)"
+        },
+        "900": {
+          "$value": "#0B1F44",
+          "$type": "color",
+          "$description": "Official Midnight Navy primary brand color (immutable)"
+        },
+        "800": {
+          "$value": "#132B57",
+          "$type": "color",
+          "$description": "Midnight Navy hover and elevated dark surface (12.86:1 with ivory)"
+        },
+        "700": {
+          "$value": "#1D3B70",
+          "$type": "color",
+          "$description": "Midnight Navy active sidebar navigation row fill (10.98:1 with white)"
+        }
+      },
+      "gold": {
+        "700": {
+          "$value": "#82612E",
+          "$type": "color",
+          "$description": "WCAG AA text-safe gold accent on white/ivory surfaces (5.68:1 on white)"
+        },
+        "600": {
+          "$value": "#B89056",
+          "$type": "color",
+          "$description": "Decorative non-essential warm gold hairline accent only (2.93:1 on white — prohibited for chart strokes, text, or WCAG 3:1 UI boundaries; use color.chart.series3 #9E763E for gold chart series)"
+        },
+        "500": {
+          "$value": "#D4AF7A",
+          "$type": "color",
+          "$description": "Official Champagne Gold brand accent (immutable; dark-surface & decorative use only)"
+        },
+        "100": {
+          "$value": "#F7F1E4",
+          "$type": "color",
+          "$description": "Subtle warm gold tint background paired with #7A5A2A or #0B1F44 text"
+        },
+        "textOnTint": {
+          "$value": "#7A5A2A",
+          "$type": "color",
+          "$description": "Accessible gold-brown text on brand.gold.100 (5.61:1 AA)"
+        }
+      },
+      "ivory": {
+        "50": {
+          "$value": "#F8F6F0",
+          "$type": "color",
+          "$description": "Official Ivory Cream light application canvas (immutable)"
+        },
+        "100": {
+          "$value": "#EFECE3",
+          "$type": "color",
+          "$description": "Muted warm ivory for segmented tracks, table headers, and skeleton bases"
+        },
+        "200": {
+          "$value": "#E4DFD3",
+          "$type": "color",
+          "$description": "Warm ivory structural divider tint"
+        }
+      },
+      "slate": {
+        "800": {
+          "$value": "#243652",
+          "$type": "color",
+          "$description": "Slate Blue active/pressed state for secondary buttons (12.18:1 with white)"
+        },
+        "700": {
+          "$value": "#2E4465",
+          "$type": "color",
+          "$description": "Slate Blue hover state for secondary actions (9.85:1 with white)"
+        },
+        "600": {
+          "$value": "#3A547A",
+          "$type": "color",
+          "$description": "Official Slate Blue secondary brand color (immutable)"
+        },
+        "100": {
+          "$value": "#E8EEF5",
+          "$type": "color",
+          "$description": "Light selected surface and Finance Agent subtle tint"
+        },
+        "50": {
+          "$value": "#F2F5F9",
+          "$type": "color",
+          "$description": "Whisper slate hover surface on light cards and tables"
+        }
+      }
+    },
+    "surface": {
+      "app": {
+        "$value": "{color.brand.ivory.50}",
+        "$type": "color",
+        "$description": "Primary light application background canvas",
+        "$extensions": {
+          "com.agentica": {
+            "resolved": "#F8F6F0"
+          }
+        }
+      },
+      "sidebar": {
+        "$value": "{color.brand.navy.900}",
+        "$type": "color",
+        "$description": "Persistent left navigation sidebar surface",
+        "$extensions": {
+          "com.agentica": {
+            "resolved": "#0B1F44"
+          }
+        }
+      },
+      "header": {
+        "$value": "#FFFFFF",
+        "$type": "color",
+        "$description": "Sticky top application header surface"
+      },
+      "card": {
+        "$value": "#FFFFFF",
+        "$type": "color",
+        "$description": "Default card and operational container surface"
+      },
+      "elevated": {
+        "$value": "#FFFFFF",
+        "$type": "color",
+        "$description": "Dialogs, popovers, dropdown menus, and command palettes"
+      },
+      "subtle": {
+        "$value": "#F4F1EA",
+        "$type": "color",
+        "$description": "Recessed nested zones such as file upload dropzones and metadata wells"
+      },
+      "input": {
+        "$value": "#FFFFFF",
+        "$type": "color",
+        "$description": "Interactive form control background"
+      },
+      "hover": {
+        "$value": "{color.brand.slate.50}",
+        "$type": "color",
+        "$description": "Light-surface hover fill for rows, menu items, and ghost/outline buttons",
+        "$extensions": {
+          "com.agentica": {
+            "resolved": "#F2F5F9"
+          }
+        }
+      },
+      "selected": {
+        "$value": "{color.brand.slate.100}",
+        "$type": "color",
+        "$description": "Selected row, active filter chip, or active option surface",
+        "$extensions": {
+          "com.agentica": {
+            "resolved": "#E8EEF5"
+          }
+        }
+      },
+      "darkCard": {
+        "$value": "{color.brand.navy.900}",
+        "$type": "color",
+        "$description": "Executive dark feature card surface (maximum one per light view)",
+        "$extensions": {
+          "com.agentica": {
+            "resolved": "#0B1F44"
+          }
+        }
+      },
+      "disabled": {
+        "$value": "#ECEAE4",
+        "$type": "color",
+        "$description": "Disabled control and locked field fill"
+      },
+      "scrim": {
+        "$value": "rgba(11, 31, 68, 0.56)",
+        "$type": "color",
+        "$description": "Midnight Navy tinted modal and drawer backdrop overlay"
+      }
+    },
+    "border": {
+      "subtle": {
+        "$value": "#E6E2D8",
+        "$type": "color",
+        "$description": "Card outer borders, header bottom border, and table row dividers"
+      },
+      "default": {
+        "$value": "#D6D0C4",
+        "$type": "color",
+        "$description": "Popover, dropdown, dialog, and outline button border"
+      },
+      "input": {
+        "$value": "#8C877D",
+        "$type": "color",
+        "$description": "WCAG 2.2 SC 1.4.11 compliant interactive form control border (3.57:1 on white)"
+      },
+      "strong": {
+        "$value": "#596577",
+        "$type": "color",
+        "$description": "Hover border on inputs and interactive cards"
+      },
+      "dark": {
+        "$value": "#1E355E",
+        "$type": "color",
+        "$description": "Divider and structural border on Midnight Navy surfaces"
+      },
+      "gold": {
+        "$value": "{color.brand.gold.500}",
+        "$type": "color",
+        "$description": "Restrained luxury accent border on dark cards and active sidebar indicator",
+        "$extensions": {
+          "com.agentica": {
+            "resolved": "#D4AF7A"
+          }
+        }
+      },
+      "focusLight": {
+        "$value": "{color.brand.slate.600}",
+        "$type": "color",
+        "$description": "Keyboard focus-visible ring on light surfaces (7.69:1 on white)",
+        "$extensions": {
+          "com.agentica": {
+            "resolved": "#3A547A"
+          }
+        }
+      },
+      "focusDark": {
+        "$value": "{color.brand.gold.500}",
+        "$type": "color",
+        "$description": "Keyboard focus-visible ring on Midnight Navy surfaces (7.89:1 on navy)",
+        "$extensions": {
+          "com.agentica": {
+            "resolved": "#D4AF7A"
+          }
+        }
+      }
+    },
+    "text": {
+      "primary": {
+        "$value": "{color.brand.navy.900}",
+        "$type": "color",
+        "$description": "Primary readable text on light surfaces (16.23:1 on white, 15.02:1 on ivory)",
+        "$extensions": {
+          "com.agentica": {
+            "resolved": "#0B1F44"
+          }
+        }
+      },
+      "secondary": {
+        "$value": "#475569",
+        "$type": "color",
+        "$description": "Subtitles, descriptions, and helper text (7.58:1 on white, 7.01:1 on ivory)"
+      },
+      "muted": {
+        "$value": "#596577",
+        "$type": "color",
+        "$description": "Captions, timestamps, placeholders, and chart ticks (5.91:1 on white, 5.47:1 on ivory)"
+      },
+      "disabled": {
+        "$value": "#848E9C",
+        "$type": "color",
+        "$description": "Disabled control text and icons"
+      },
+      "link": {
+        "$value": "{color.brand.slate.600}",
+        "$type": "color",
+        "$description": "Interactive inline link text (7.69:1 on white)",
+        "$extensions": {
+          "com.agentica": {
+            "resolved": "#3A547A"
+          }
+        }
+      },
+      "inverse": {
+        "$value": "{color.brand.ivory.50}",
+        "$type": "color",
+        "$description": "Primary foreground text on Midnight Navy surfaces (15.02:1)",
+        "$extensions": {
+          "com.agentica": {
+            "resolved": "#F8F6F0"
+          }
+        }
+      },
+      "inverseMuted": {
+        "$value": "#B8C7DC",
+        "$type": "color",
+        "$description": "Secondary and inactive labels on Midnight Navy surfaces (9.46:1)"
+      },
+      "goldAccent": {
+        "$value": "{color.brand.gold.500}",
+        "$type": "color",
+        "$description": "Highlighted text and active icons on Midnight Navy surfaces only (7.89:1)",
+        "$extensions": {
+          "com.agentica": {
+            "resolved": "#D4AF7A"
+          }
+        }
+      }
+    },
+    "semantic": {
+      "success": {
+        "fg": {
+          "$value": "#166534",
+          "$type": "color",
+          "$description": "Success/Completed/Active foreground text (6.76:1 on success.bg)"
+        },
+        "base": {
+          "$value": "#15803D",
+          "$type": "color",
+          "$description": "Success icon, dot, and confidence ring fill"
+        },
+        "bg": {
+          "$value": "#ECFDF3",
+          "$type": "color",
+          "$description": "Success badge and alert surface"
+        },
+        "border": {
+          "$value": "#BBF7D0",
+          "$type": "color",
+          "$description": "Success subtle border"
+        }
+      },
+      "warning": {
+        "fg": {
+          "$value": "#92400E",
+          "$type": "color",
+          "$description": "Warning/Pending foreground text (6.84:1 on warning.bg)"
+        },
+        "base": {
+          "$value": "#B45309",
+          "$type": "color",
+          "$description": "Warning icon and threshold indicator"
+        },
+        "bg": {
+          "$value": "#FFFBEB",
+          "$type": "color",
+          "$description": "Warning badge and alert surface"
+        },
+        "border": {
+          "$value": "#FDE68A",
+          "$type": "color",
+          "$description": "Warning subtle border"
+        }
+      },
+      "error": {
+        "fg": {
+          "$value": "#991B1B",
+          "$type": "color",
+          "$description": "Error/Failed foreground text (7.60:1 on error.bg)"
+        },
+        "base": {
+          "$value": "#B91C1C",
+          "$type": "color",
+          "$description": "Destructive CTA fill and error input border (6.47:1 with white)"
+        },
+        "hover": {
+          "$value": "#991B1B",
+          "$type": "color",
+          "$description": "Destructive CTA hover fill (8.31:1 with white)"
+        },
+        "active": {
+          "$value": "#7F1D1D",
+          "$type": "color",
+          "$description": "Destructive CTA pressed fill (10.02:1 with white)"
+        },
+        "bg": {
+          "$value": "#FEF2F2",
+          "$type": "color",
+          "$description": "Error badge and alert surface"
+        },
+        "border": {
+          "$value": "#FECACA",
+          "$type": "color",
+          "$description": "Error subtle border"
+        }
+      },
+      "info": {
+        "fg": {
+          "$value": "#1E40AF",
+          "$type": "color",
+          "$description": "Information/Processing foreground text (8.01:1 on info.bg)"
+        },
+        "base": {
+          "$value": "#1D4ED8",
+          "$type": "color",
+          "$description": "Info icon and active processing indicator"
+        },
+        "bg": {
+          "$value": "#EFF6FF",
+          "$type": "color",
+          "$description": "Info badge and alert surface"
+        },
+        "border": {
+          "$value": "#BFDBFE",
+          "$type": "color",
+          "$description": "Info subtle border"
+        }
+      },
+      "neutral": {
+        "fg": {
+          "$value": "#334155",
+          "$type": "color",
+          "$description": "Offline/Inactive/Metadata foreground text (9.45:1 on neutral.bg)"
+        },
+        "base": {
+          "$value": "#475569",
+          "$type": "color",
+          "$description": "Neutral status icon and offline dot"
+        },
+        "bg": {
+          "$value": "#F1F5F9",
+          "$type": "color",
+          "$description": "Neutral badge and tag fill"
+        },
+        "border": {
+          "$value": "#CBD5E1",
+          "$type": "color",
+          "$description": "Neutral badge border"
+        }
+      },
+      "disabled": {
+        "fg": {
+          "$value": "#848E9C",
+          "$type": "color",
+          "$description": "Disabled semantic foreground"
+        },
+        "bg": {
+          "$value": "#ECEAE4",
+          "$type": "color",
+          "$description": "Disabled semantic surface"
+        },
+        "border": {
+          "$value": "#DDD8CC",
+          "$type": "color",
+          "$description": "Disabled semantic border"
+        }
+      }
+    },
+    "chart": {
+      "series1": {
+        "$value": "#0B1F44",
+        "$type": "color",
+        "$description": "Primary chart series — Midnight Navy (16.23:1 on white, 15.02:1 on ivory)"
+      },
+      "series2": {
+        "$value": "#3A547A",
+        "$type": "color",
+        "$description": "Secondary comparison series — Slate Blue (7.69:1 on white, 7.12:1 on ivory)"
+      },
+      "series3": {
+        "$value": "#9E763E",
+        "$type": "color",
+        "$description": "Accent category series — Brand Gold Deep (4.11:1 on white, 3.80:1 on ivory; WCAG 1.4.11 PASS)"
+      },
+      "series4": {
+        "$value": "#0F766E",
+        "$type": "color",
+        "$description": "Fourth series — Enterprise Teal (5.47:1 on white, 5.06:1 on ivory)"
+      },
+      "series5": {
+        "$value": "#4F46E5",
+        "$type": "color",
+        "$description": "Fifth series — Muted Indigo (6.29:1 on white, 5.82:1 on ivory)"
+      },
+      "series6": {
+        "$value": "#B45309",
+        "$type": "color",
+        "$description": "Sixth series — Enterprise Amber (5.02:1 on white, 4.65:1 on ivory)"
+      },
+      "other": {
+        "$value": "#64748B",
+        "$type": "color",
+        "$description": "Grouped residual/Other slice — Slate Neutral (4.76:1 on white, 4.40:1 on ivory; WCAG 1.4.11 PASS)"
+      },
+      "gridline": {
+        "$value": "#E6E2D8",
+        "$type": "color",
+        "$description": "Horizontal dashed Recharts CartesianGrid stroke"
+      },
+      "axisTick": {
+        "$value": "#596577",
+        "$type": "color",
+        "$description": "Accessible X/Y axis label color (5.91:1 on white, 5.47:1 on ivory)"
+      }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "display": {
+        "$value": "\"Plus Jakarta Sans\", \"IBM Plex Sans Arabic\", \"Inter\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "$type": "fontFamily",
+        "$description": "Display headlines, page titles, and KPI numerals",
+        "$extensions": {
+          "com.agentica": {
+            "status": "approved-v1.2.0",
+            "hosting": "@fontsource (+ @fontsource/ibm-plex-sans-arabic fallback)"
+          }
+        }
+      },
+      "sans": {
+        "$value": "\"Inter\", \"IBM Plex Sans Arabic\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+        "$type": "fontFamily",
+        "$description": "Primary UI body copy, labels, forms, and tables",
+        "$extensions": {
+          "com.agentica": {
+            "status": "approved-v1.2.0",
+            "hosting": "@fontsource (+ @fontsource/ibm-plex-sans-arabic fallback)"
+          }
+        }
+      },
+      "mono": {
+        "$value": "\"JetBrains Mono\", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
+        "$type": "fontFamily",
+        "$description": "Audit IDs, API keys, JSON payloads, and document hashes",
+        "$extensions": {
+          "com.agentica": {
+            "status": "approved-v1.2.0",
+            "hosting": "@fontsource"
+          }
+        }
+      }
+    },
+    "scale": {
+      "displayLg": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.display}",
+          "fontSize": "2.25rem",
+          "fontWeight": 600,
+          "lineHeight": 1.2,
+          "letterSpacing": "-0.025em"
+        }
+      },
+      "displaySm": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.display}",
+          "fontSize": "1.875rem",
+          "fontWeight": 600,
+          "lineHeight": 1.25,
+          "letterSpacing": "-0.02em"
+        }
+      },
+      "headingPage": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.display}",
+          "fontSize": "1.5rem",
+          "fontWeight": 600,
+          "lineHeight": 1.3,
+          "letterSpacing": "-0.02em"
+        }
+      },
+      "headingSection": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.display}",
+          "fontSize": "1.125rem",
+          "fontWeight": 600,
+          "lineHeight": 1.35,
+          "letterSpacing": "-0.015em"
+        }
+      },
+      "headingSub": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.sans}",
+          "fontSize": "1rem",
+          "fontWeight": 600,
+          "lineHeight": 1.4,
+          "letterSpacing": "-0.01em"
+        }
+      },
+      "bodyLg": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.sans}",
+          "fontSize": "0.9375rem",
+          "fontWeight": 400,
+          "lineHeight": 1.55,
+          "letterSpacing": "0em"
+        }
+      },
+      "bodyMd": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.sans}",
+          "fontSize": "0.875rem",
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0em"
+        }
+      },
+      "bodySecondary": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.sans}",
+          "fontSize": "0.8125rem",
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "letterSpacing": "0em"
+        }
+      },
+      "labelMd": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.sans}",
+          "fontSize": "0.8125rem",
+          "fontWeight": 500,
+          "lineHeight": 1.35,
+          "letterSpacing": "0em"
+        }
+      },
+      "labelSm": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.sans}",
+          "fontSize": "0.75rem",
+          "fontWeight": 600,
+          "lineHeight": 1.3,
+          "letterSpacing": "0.04em"
+        }
+      },
+      "caption": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.sans}",
+          "fontSize": "0.75rem",
+          "fontWeight": 400,
+          "lineHeight": 1.4,
+          "letterSpacing": "0.01em"
+        }
+      },
+      "buttonLg": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.sans}",
+          "fontSize": "0.9375rem",
+          "fontWeight": 500,
+          "lineHeight": 1.2,
+          "letterSpacing": "0em"
+        }
+      },
+      "buttonMd": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.sans}",
+          "fontSize": "0.875rem",
+          "fontWeight": 500,
+          "lineHeight": 1.2,
+          "letterSpacing": "0em"
+        }
+      },
+      "buttonSm": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.sans}",
+          "fontSize": "0.8125rem",
+          "fontWeight": 500,
+          "lineHeight": 1.2,
+          "letterSpacing": "0em"
+        }
+      },
+      "tableHeader": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.sans}",
+          "fontSize": "0.75rem",
+          "fontWeight": 600,
+          "lineHeight": 1.3,
+          "letterSpacing": "0.03em"
+        }
+      },
+      "tableCell": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.sans}",
+          "fontSize": "0.875rem",
+          "fontWeight": 400,
+          "lineHeight": 1.4,
+          "letterSpacing": "0em"
+        }
+      },
+      "metricLg": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.display}",
+          "fontSize": "1.75rem",
+          "fontWeight": 700,
+          "lineHeight": 1.15,
+          "letterSpacing": "-0.02em"
+        },
+        "$extensions": {
+          "com.agentica": {
+            "fontVariantNumeric": "tabular-nums"
+          }
+        }
+      },
+      "metricMd": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.display}",
+          "fontSize": "1.25rem",
+          "fontWeight": 600,
+          "lineHeight": 1.2,
+          "letterSpacing": "-0.015em"
+        },
+        "$extensions": {
+          "com.agentica": {
+            "fontVariantNumeric": "tabular-nums"
+          }
+        }
+      },
+      "metricDelta": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.sans}",
+          "fontSize": "0.75rem",
+          "fontWeight": 600,
+          "lineHeight": 1.2,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "com.agentica": {
+            "fontVariantNumeric": "tabular-nums"
+          }
+        }
+      },
+      "chartLabel": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.sans}",
+          "fontSize": "0.75rem",
+          "fontWeight": 400,
+          "lineHeight": 1.25,
+          "letterSpacing": "0em"
+        },
+        "$extensions": {
+          "com.agentica": {
+            "fontVariantNumeric": "tabular-nums"
+          }
+        }
+      },
+      "codeSm": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{typography.fontFamily.mono}",
+          "fontSize": "0.8125rem",
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0em"
+        }
+      }
+    }
+  },
+  "spacing": {
+    "0": {
+      "$value": "0px",
+      "$type": "dimension"
+    },
+    "0.5": {
+      "$value": "2px",
+      "$type": "dimension"
+    },
+    "1": {
+      "$value": "4px",
+      "$type": "dimension"
+    },
+    "1.5": {
+      "$value": "6px",
+      "$type": "dimension"
+    },
+    "2": {
+      "$value": "8px",
+      "$type": "dimension"
+    },
+    "3": {
+      "$value": "12px",
+      "$type": "dimension"
+    },
+    "4": {
+      "$value": "16px",
+      "$type": "dimension"
+    },
+    "5": {
+      "$value": "20px",
+      "$type": "dimension"
+    },
+    "6": {
+      "$value": "24px",
+      "$type": "dimension"
+    },
+    "8": {
+      "$value": "32px",
+      "$type": "dimension"
+    },
+    "10": {
+      "$value": "40px",
+      "$type": "dimension"
+    },
+    "12": {
+      "$value": "48px",
+      "$type": "dimension"
+    },
+    "16": {
+      "$value": "64px",
+      "$type": "dimension"
+    }
+  },
+  "layout": {
+    "sidebarWidth": {
+      "$value": "256px",
+      "$type": "dimension",
+      "$description": "Expanded desktop sidebar width"
+    },
+    "sidebarCompactWidth": {
+      "$value": "240px",
+      "$type": "dimension",
+      "$description": "Compact laptop sidebar width"
+    },
+    "sidebarCollapsedWidth": {
+      "$value": "72px",
+      "$type": "dimension",
+      "$description": "Icon-only collapsed sidebar width"
+    },
+    "headerHeight": {
+      "$value": "64px",
+      "$type": "dimension",
+      "$description": "Desktop sticky header height"
+    },
+    "headerTabletHeight": {
+      "$value": "60px",
+      "$type": "dimension",
+      "$description": "Tablet sticky header height (768px–1023px)"
+    },
+    "headerMobileHeight": {
+      "$value": "56px",
+      "$type": "dimension",
+      "$description": "Mobile sticky header height"
+    },
+    "containerMaxWidth": {
+      "$value": "1440px",
+      "$type": "dimension",
+      "$description": "Maximum centered workspace content width"
+    },
+    "controlHeightSm": {
+      "$value": "32px",
+      "$type": "dimension",
+      "$description": "Compact button and filter height"
+    },
+    "controlHeightMd": {
+      "$value": "40px",
+      "$type": "dimension",
+      "$description": "Default button and form input height"
+    },
+    "controlHeightLg": {
+      "$value": "44px",
+      "$type": "dimension",
+      "$description": "Large CTA and touch-target minimum height"
+    }
+  },
+  "borderRadius": {
+    "none": {
+      "$value": "0px",
+      "$type": "dimension"
+    },
+    "xs": {
+      "$value": "4px",
+      "$type": "dimension",
+      "$description": "Checkboxes, code pills, bar chart top corners"
+    },
+    "sm": {
+      "$value": "6px",
+      "$type": "dimension",
+      "$description": "Small buttons, tooltips, dropdown rows, tags"
+    },
+    "md": {
+      "$value": "8px",
+      "$type": "dimension",
+      "$description": "Default buttons, inputs, selects, alerts, nav rows"
+    },
+    "lg": {
+      "$value": "12px",
+      "$type": "dimension",
+      "$description": "Cards, popovers, dropdown containers, upload dropzones"
+    },
+    "xl": {
+      "$value": "16px",
+      "$type": "dimension",
+      "$description": "Dialogs, modals, command palette, featured dark card"
+    },
+    "full": {
+      "$value": "9999px",
+      "$type": "dimension",
+      "$description": "Status dots, avatars, switches, status pills"
+    }
+  },
+  "borderWidth": {
+    "hairline": {
+      "$value": "1px",
+      "$type": "dimension"
+    },
+    "emphasis": {
+      "$value": "1.5px",
+      "$type": "dimension"
+    },
+    "accent": {
+      "$value": "3px",
+      "$type": "dimension"
+    }
+  },
+  "elevation": {
+    "none": {
+      "$value": "none",
+      "$type": "shadow"
+    },
+    "xs": {
+      "$value": "0 1px 2px 0 rgba(11, 31, 68, 0.05)",
+      "$type": "shadow",
+      "$description": "Resting cards, inputs, outline buttons"
+    },
+    "sm": {
+      "$value": "0 2px 6px -1px rgba(11, 31, 68, 0.07), 0 1px 3px -1px rgba(11, 31, 68, 0.04)",
+      "$type": "shadow",
+      "$description": "Hovered interactive cards and scrolled header"
+    },
+    "md": {
+      "$value": "0 8px 20px -4px rgba(11, 31, 68, 0.10), 0 3px 6px -3px rgba(11, 31, 68, 0.05)",
+      "$type": "shadow",
+      "$description": "Dropdowns, popovers, tooltips, toasts"
+    },
+    "lg": {
+      "$value": "0 20px 40px -10px rgba(11, 31, 68, 0.18), 0 8px 16px -6px rgba(11, 31, 68, 0.08)",
+      "$type": "shadow",
+      "$description": "Dialogs, modals, command palette, drawers"
+    }
+  },
+  "zIndex": {
+    "base": {
+      "$value": 0,
+      "$type": "number"
+    },
+    "sticky": {
+      "$value": 20,
+      "$type": "number"
+    },
+    "sidebar": {
+      "$value": 30,
+      "$type": "number"
+    },
+    "popover": {
+      "$value": 40,
+      "$type": "number"
+    },
+    "modal": {
+      "$value": 50,
+      "$type": "number"
+    },
+    "toast": {
+      "$value": 60,
+      "$type": "number"
+    },
+    "tooltip": {
+      "$value": 70,
+      "$type": "number"
+    }
+  },
+  "motion": {
+    "duration": {
+      "instant": {
+        "$value": "100ms",
+        "$type": "duration"
+      },
+      "fast": {
+        "$value": "150ms",
+        "$type": "duration"
+      },
+      "normal": {
+        "$value": "220ms",
+        "$type": "duration"
+      },
+      "moderate": {
+        "$value": "300ms",
+        "$type": "duration"
+      },
+      "chart": {
+        "$value": "450ms",
+        "$type": "duration"
+      }
+    },
+    "easing": {
+      "standard": {
+        "$value": [
+          0.2,
+          0,
+          0,
+          1
+        ],
+        "$type": "cubicBezier"
+      },
+      "enter": {
+        "$value": [
+          0,
+          0,
+          0.2,
+          1
+        ],
+        "$type": "cubicBezier"
+      },
+      "exit": {
+        "$value": [
+          0.4,
+          0,
+          1,
+          1
+        ],
+        "$type": "cubicBezier"
+      }
+    }
+  },
+  "breakpoints": {
+    "sm": {
+      "$value": "640px",
+      "$type": "dimension"
+    },
+    "md": {
+      "$value": "768px",
+      "$type": "dimension"
+    },
+    "lg": {
+      "$value": "1024px",
+      "$type": "dimension"
+    },
+    "xl": {
+      "$value": "1280px",
+      "$type": "dimension"
+    },
+    "2xl": {
+      "$value": "1536px",
+      "$type": "dimension"
+    }
+  }
+}

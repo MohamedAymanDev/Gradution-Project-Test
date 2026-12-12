@@ -1,0 +1,58 @@
+{
+  "datasets": [
+    {
+      "name": "cv_ground_truth",
+      "task": "T3 data collection / CV extraction ground truth",
+      "path": "data/resumes/cv_ground_truth_aligned.json",
+      "format": "json",
+      "records": 2050,
+      "fields": [
+        "certifications",
+        "current_title",
+        "education",
+        "email",
+        "experience_years",
+        "file_name",
+        "linkedin",
+        "location",
+        "name",
+        "phone",
+        "skills",
+        "summary"
+      ],
+      "source": "P6 CV ground truth set, aligned to the HR agent output shape",
+      "owner": "P6",
+      "notes": "One record per CV. experience_years is computed from the experience periods in the CV. See data/resumes/README.md."
+    },
+    {
+      "name": "emails_normalised",
+      "task": "T3 data collection / email classification",
+      "path": "data/emails/emails_normalised.csv",
+      "format": "csv",
+      "records": 4993,
+      "columns": [
+        "message_id",
+        "subject",
+        "sender",
+        "body",
+        "label",
+        "category",
+        "department",
+        "priority",
+        "split"
+      ],
+      "split_counts": {
+        "train": 3495,
+        "test": 749,
+        "val": 749
+      },
+      "category_counts": {
+        "other": 3531,
+        "spam": 1462
+      },
+      "source": "P6 normalised email set (Enron sample), labelled ham/spam and mapped to project categories",
+      "owner": "P6",
+      "notes": "label is the original ham/spam; category is the project mapping; see data/emails/label_mapping.md."
+    }
+  ]
+}

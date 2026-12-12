@@ -1,0 +1,8 @@
+From: hr.manager@agentica.example
+To: agents@agentica.example
+Subject: Leave request for next week
+
+Dear HR team,
+I would like to request annual leave from 12 to 16 April 2026.
+Best regards,
+Sara

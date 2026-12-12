@@ -1,0 +1,15 @@
+INVOICE
+Cairo Office Supplies
+14 Tahrir Street, Cairo
+
+Invoice No: INV-2026-0042
+Date: 2026-03-11
+Bill To: finance@agentica.example
+
+Item (Product ID)            Qty   Unit Price   Amount
+A4 paper box (SKU-118)         4        11.39      45.56
+Toner cartridge (SKU-204)      2        89.00     178.00
+
+Subtotal                                           223.56
+VAT 14%                                             31.30
+TOTAL                                              254.86

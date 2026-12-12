@@ -1,0 +1,259 @@
+AGENTICA - الأسبوع الأول: كل التجارب اللي تقدر تجربها
+=====================================================
+
+الملف ده مكتوب عشان تمشي عليه بالترتيب وتعلّم على كل تجربة. كل تجربة فيها:
+الطلب بالظبط، والنتيجة اللي المفروض تشوفها، وإيه اللي معنى إن النتيجة مختلفة.
+
+قبل ما تبدأ
+-----------
+- شغّل السيرفر: uvicorn backend.app.main:app --reload
+- افتح Swagger: http://127.0.0.1:8000/docs
+- الحسابات التلاتة (بتتعمل أول مرة لوحدها في data/agentica.db):
+  admin@agentica.com / Admin123!   (role=admin, department=executive, clearance=4)
+  finance@agentica.com / Finance123! (role=employee, department=finance, clearance=2)
+  hr@agentica.com / Hr12345!       (role=employee, department=hr, clearance=2)
+- ملاحظة مهمة قبل أي تجربة: الـ .env بييجي فاضي من غير مفتاح موديل، فالردود بتيجي من
+  (lexical reader) بيقرا data/knowledge_bases، مش من موديل. ده مقصود وشغال.
+  يعني الردود نصية من المستندات نفسها، مش صياغة موديل.
+- طريقة التوكن: POST /auth/login، انسخ access_token، دوس Authorize، الصق التوكن،
+  بعدها Authorize و Close. كل التجارب اللي تحت (ما عدا تسجيل الدخول) محتاجة التوكن.
+
+
+1) تسجيل الدخول
+---------------
+1.1 POST /auth/login
+    {"email":"admin@agentica.com","password":"Admin123!"}
+    المتوقع: 200، والرد فيه access_token و expires_in_minutes و user.
+    و user.role = "admin" و user.clearance_level = 4.
+    لو رجع 401: الباسورد أو الإيميل غلط، أو الداتابيز اتعملت بحسابات تانية.
+
+1.2 نفس الطلب بـ finance@agentica.com / Finance123!
+    المتوقع: 200، user.department = "finance"، user.clearance_level = 2.
+
+1.3 نفس الطلب بـ hr@agentica.com / Hr12345!
+    المتوقع: 200، user.department = "hr"، user.clearance_level = 2.
+
+1.4 باسورد غلط: {"email":"finance@agentica.com","password":"wrong"}
+    المتوقع: 401، و error_code = "ERR_INVALID_CREDENTIALS"، و message =
+    "Wrong email or password".
+    لو رجع 200: مشكلة أمنية كبيرة، وقّف وبلّغ.
+
+1.5 إيميل مش موجود: {"email":"nobody@agentica.com","password":"x"}
+    المتوقع: نفس 1.4 بالحرف: 401 و ERR_INVALID_CREDENTIALS.
+    ده مقصود: مفيش تفريق بين "الإيميل مش موجود" و"الباسورد غلط" عشان محدش يعرف
+    مين مسجل ومين لأ. لو الرسالة مختلفة، ده تسريب معلومات.
+
+1.6 طلب ناقص: {"email":"finance@agentica.com"} من غير password
+    المتوقع: 422، و error_code = "ERR_VALIDATION"، و message =
+    "Request validation failed".
+    لو رجع 500: الفاليديشن مش متظبطة.
+
+
+2) التوكن والأخطاء
+------------------
+2.1 أي endpoint محمي من غير توكن (مثلاً GET /documents) بـ Authorize متشال
+    المتوقع: 401، و error_code = "ERR_UNAUTHENTICATED"، و message =
+    "Missing bearer token".
+
+2.2 توكن متعدل: خد التوكن وزوّد حرف في آخره
+    المتوقع: 401، و error_code = "ERR_TOKEN_INVALID"، و message = "Signature mismatch".
+    لو رجع 200: التوقيع مش بيتأكد، وده باج خطير.
+
+2.3 GET /auth/me بالتوكن الصح
+    المتوقع: 200، ويرجع نفس بيانات المستخدم اللي في التوكن (email, role,
+    department, clearance_level).
+
+
+3) الصلاحيات: أهم تجربة في المشروع
+----------------------------------
+المستند اللي هنستخدمه: data/knowledge_bases/finance/finance_04_executive_budget_audit.txt
+ده مستوى 4 (classification_level: 4) وقسمه finance، وعنوانه فيه كلمة RESTRICTED.
+
+3.1 سجّل دخول بـ finance (clearance 2) واسأل:
+    POST /query
+    {"question":"what is the executive budget reserves policy?","domain":"finance","top_k":5}
+    اللي المفروض تشوفه: الإجابة ما فيهاش نص المستند المحظور. المصادر (sources) كلها
+    مستندات مستوى 2 أو أقل. لو ظهر عنوان "Executive Budget Reserves & M&A Audit
+    Controls (RESTRICTED)" أو أي جملة منه، يبقى ده باج في الفلترة وبلّغ فورًا.
+    ملاحظة أمينة: ممكن النظام يرد بجزء من مستند تاني مسموح (مش "not found")،
+    لأن القارئ النصي بيرد بأقرب حاجة مسموحة. المهم إن المحتوى المحظور ما يظهرش.
+
+3.2 سجّل دخول بـ admin (clearance 4) واسأل نفس السؤال بنفس الـ domain
+    المتوقع: الإجابة بتبدأ بعنوان المستند المحظور نفسه، والمصادر فيها
+    finance_04_executive_budget_audit.txt.
+    لو الاتنين ردوا بنفس الإجابة: الفلترة مش شغالة، ده باج.
+
+3.3 GET /documents بـ finance
+    المتوقع: قايمة مستندات، كلها classification_level أصغر من أو يساوي 2.
+    لو ظهر مستند مستواه 4: الباج في list_documents.
+
+3.4 GET /documents بـ admin
+    المتوقع: كل المستندات، ومنها اللي مستواها 4.
+
+3.5 الـ 403 (ERR_FORBIDDEN) - اعرف الحقيقة دي
+    الكود فيه حماية 403 على الرفع (require_staff: admin أو employee بس)، لكن
+    مفيش حساب visitor في الأسبوع الأول، فمش ممكن تشوف 403 بالحسابات الموجودة.
+    ده نقص في الداتا مش في التجربة، والـ visitor متخطط للمرحلة التانية.
+    لو حد قالك "جرّب 403"، الصح إنك تقول مش متاح دلوقتي، مش إنك تلف حولها.
+
+
+4) الاستعلام (Query)
+--------------------
+4.1 سؤال ليه إجابة، بـ hr:
+    {"question":"how many annual leave days do full-time employees get?","domain":"hr","top_k":5}
+    المتوقع: إجابة فيها 21 يوم (21 working days)، والمصادر فيها مستند الإجازات.
+    لو رجع "Not found in the documents.": جرّب تسأل بـ domain فاضي أو تأكد إن
+    data/knowledge_bases موجودة.
+
+4.2 سؤال مالوش أي كلمة مشتركة مع المستندات:
+    {"question":"zzz qqq vvv","domain":"finance","top_k":5}
+    المتوقع: الإجابة "Not found in the documents."، و sources = []،
+    و confidence = 0.0.
+
+4.3 سؤال فاضي أو حرف واحد: {"question":"a"}
+    المتوقع: 422 و ERR_VALIDATION، لأن أقل طول للسؤال حرفين.
+
+4.4 domain مش مدعوم: {"question":"test question","domain":"legal","top_k":5}
+    المتوقع: 400، و error_code = "ERR_UNSUPPORTED_DOMAIN"، و details فيها
+    الأقسام المسموحة: company, finance, hr.
+    (ملاحظة: legal موجود كقسم في المستخدمين، بس مش مدعوم في البحث.)
+
+4.5 من غير domain: {"question":"what is the invoice approval process?"}
+    المتوقع: finance بيروح finance، hr بيروح hr، و admin بيروح كل الأقسام
+    (domain = null). لو finance رجع مستندات hr، ده باج.
+
+4.6 نفس السؤال بـ top_k مختلف:
+    مرة {"question":"what is the invoice approval process?","domain":"finance","top_k":1}
+    ومرة top_k=20
+    المتوقع: top_k=1 بيرجع مصدر واحد أو أقل، top_k=20 بيرجع مصادر أكتر.
+    top_k=0 أو top_k=21 → 422 (الحد من 1 لـ 20).
+
+4.7 جرّب تسأل نفس السؤال تلات مرات ورا بعض
+    المتوقع: نفس الإجابة تقريبًا كل مرة، و queries في الداشبورد بيزيد 3.
+    لو الإجابة بتتغير عشوائيًا، ده دليل إن في حاجة مش ثابتة.
+
+
+5) الرفع و DocAI
+----------------
+ملفات جاهزة في data/samples: invoice.pdf, invoice_simple.pdf, invoice_text.txt,
+corrupt.pdf, hr_leave_policy.md, finance_travel_policy.md, email_request.txt
+
+5.1 POST /documents/upload (multipart، الحقل اسمه file) بملف data/samples/invoice.pdf
+    المتوقع: 201، والرد فيه document و needs_review و review_reasons.
+    document.doc_type = "invoice"، و structured_data فيها الحقول اللي اتاستخرجت،
+    و document.department = finance و classification_level = 2 (لو اللي رفع finance).
+    needs_review = true لو confidence_score أقل من 0.85، والسبب في review_reasons.
+
+5.2 ارفع data/samples/corrupt.pdf
+    المتوقع: يا إما 201 بـ confidence_score منخفض جدًا و needs_review = true،
+    يا إما خطأ واضح. المهم إنه ما يدّعيش نجاح بثقة عالية على ملف تالف.
+
+5.3 ارفع ملف .md (مثلاً finance_travel_policy.md)
+    المتوقع: 415، و error_code = "ERR_UNSUPPORTED_FORMAT"، و details فيها
+    الصيغ المسموحة: .docx .jpeg .jpg .pdf .png .tif .tiff .txt
+    (الـ .md و .csv مش مسموحين في الرفع، رغم إن الـ docai بيقراهم internally.)
+
+5.4 ارفع ملف أكبر من 10 ميجا
+    المتوقع: 413، و error_code = "ERR_FILE_TOO_LARGE".
+    الحد من .env: AGENTICA_MAX_UPLOAD_MB (الافتراضي 10).
+
+5.5 ارفع نفس الملف بـ admin
+    المتوقع: 201، بس department = "company" و classification_level = 1،
+    لأن أي حاجة admin بيرفعها بتتحسب عامة. لو طلع executive/4، ده باج.
+
+5.6 بعد الرفع، GET /documents
+    المتوقع: الملف الجديد ظاهر في القايمة، وبترتيب الأحدث الأول.
+
+
+6) الداشبورد والمستندات
+-----------------------
+6.1 GET /dashboard/summary لكل حساب من التلاتة
+    المتوقع: documents (عدد، ومفلتر بالصلاحية لغير admin)، pending_reviews،
+    events، queries، by_doc_type، by_department.
+    المقارنة المفيدة: رقم documents عند finance أصغر من أو يساوي رقم admin.
+
+6.2 GET /dashboard/events?limit=5
+    المتوقع: آخر 5 أحداث، وكل واحد فيه kind و department و subject و amount
+    و status و created_at. الحد الأقصى المقبول 200.
+
+6.3 اسأل سؤالين في /query وبعدها ارجع للداشبورد
+    المتوقع: queries بيزيد 2. لو ما زادش، الـ query_log مش بيتكتب.
+
+
+7) الوكلاء التانيين (finance / HR / email)
+-------------------------------------------
+7.1 اتأكد إنهم موجودين كأسماء في الكود:
+    python -c "from agents.skeletons import SKELETONS; print(sorted(SKELETONS))"
+    المتوقع: ['email_agent', 'finance_agent', 'hr_agent']
+    (الأسماء فيها لاحقة _agent، مش finance و hr و email لوحدهم.)
+
+7.2 شوف إنهم مش داخلين التوجيه:
+    python -c "from agents.supervisor import AGENTS; print(sorted(AGENTS))"
+    المتوقع: ['docai_agent', 'rag_agent', 'validation_agent'] - مفيش وكلاء
+    المرحلة التانية. يعني أي سؤال من /query مستحيل يروح لهم.
+
+7.3 جرّب توجّه ليهم بالسؤال:
+    python -c "from agents import AgentRequest, handle; r=handle(AgentRequest(user_query='x', target_agent='finance')); print(r.status, r.error.error_code, r.error.details)"
+    المتوقع: failed و ERR_UNKNOWN_AGENT، والـ details بتقول:
+    available agents: docai_agent, rag_agent, validation_agent;
+    phase-2 placeholders not yet wired: email_agent, finance_agent, hr_agent
+    ده هو الدليل إنهم مسجلين وموجودين، بس مقفولين عن التوجيه.
+
+7.4 شوف رد الوكيل نفسه لما تنده عليه مباشرة:
+    python -c "from agents.skeletons import SKELETONS; from agents import AgentRequest; from agents.state import AgentState; a=SKELETONS['finance_agent']; r=a.run(AgentState(request=AgentRequest(user_query='x'))); print(r.status, r.error.error_code, r.error.message)"
+    المتوقع: failed و ERR_NOT_IMPLEMENTED، والرسالة:
+    "finance_agent is a placeholder for T13 finance agent"
+    لو رجع success: ده ادعاء كاذب، لازم يتصلح فورًا.
+    جرّب نفس السطر بـ 'hr_agent' و 'email_agent' بدل 'finance_agent'.
+
+
+8) الاختبارات
+-------------
+8.1 pytest tests/p1_agents backend/tests evaluation/tests -q
+    المتوقع: 84 passed (33 + 37 + 14)، وتنبيه واحد (warning) من fastapi نفسه.
+    لو العدد 76: دي نسخة قديمة من الشجرة.
+    لو في فشل: اقرأ اسم الاختبار، كل اختبار هنا بيقابل حاجة في الكود.
+
+8.2 ruff check .
+    المتوقع: All checks passed.
+
+
+9) الواجهة (Frontend)
+---------------------
+9.1 cd frontend ثم npm install ثم npm run dev، والسيرفر لازم يكون شغال الأول.
+    افتح http://localhost:5173
+
+9.2 شاشة الدخول: اكتب finance@agentica.com / Finance123!
+    المتوقع: تدخل على الداشبورد. لو الرسالة "wrong email or password"،
+    السيرفر شغال بس البيانات غلط.
+
+9.3 الداشبورد
+    المتوقع: كروت فيها عدد المستندات والمراجعات المعلقة والأحداث والاستعلامات،
+    وتقسيم بالنوع والقسم. الأرقام لازم تطابق /dashboard/summary.
+
+9.4 تبويب المستندات
+    المتوقع: قايمة المستندات (نفس اللي في /documents)، وزرار رفع.
+    ارفع ملف PDF وشوفه بيظهر في القايمة بعد الرفع.
+
+9.5 تبويب الشات
+    اكتب: how many annual leave days do full-time employees get?
+    المتوقع: الإجابة تظهر ومعاها confidence و status والمصادر.
+    لو ظهرت فاضية: بص على Network في المتصفح، غالبًا 401 (التوكن خلص).
+
+9.6 سجّل خروج وادخل بـ admin، وكرر 9.4
+    المتوقع: admin بيشوف مستندات أكتر من finance، لأن الفلترة بالصلاحية.
+
+
+10) لو حصلت مشكلة، إزاي تفرّق بين باج وطلب غلط
+-----------------------------------------------
+- 401: التوكن ناقص أو غلط أو منتهي. مش باج.
+- 403: صلاحية مرفوضة. في الأسبوع الأول مش ممكن تشوفها (مفيش visitor).
+- 404: المسار غلط في Swagger. راجع اسم الـ endpoint.
+- 415: صيغة ملف مش مسموحة. راجع 5.3.
+- 422: جسم الطلب ناقص أو نوعه غلط. الرسالة في details بتقول الحقل.
+- 400: قيمة مش مدعومة (زي domain غلط).
+- 500: ده باج بجد. خد الـ details والـ timestamp وبلّغ.
+- إجابة فيها محتوى محظور لمستخدم أقل صلاحية: أخطر باج ممكن، بلّغ فورًا.
+
+آخر حاجة: الأرقام في الملف ده مطابقة للشجرة اللي اتبعتت في الزيب، مش لنسخة قديمة.
+لو رقم عندك مختلف، راجع إنك بتشتغل على نفس الشجرة.

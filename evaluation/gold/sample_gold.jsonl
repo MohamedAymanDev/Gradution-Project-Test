@@ -1,0 +1,12 @@
+{"id":"inv-01","task":"extraction","fields":{"vendor":"Acme Supplies","total_amount":1500.0,"currency":"USD","date":"2026-02-01"}}
+{"id":"inv-02","task":"extraction","fields":{"vendor":"Nile Logistics","total_amount":240.5,"currency":"EGP","date":"2026-02-03"}}
+{"id":"cv-01","task":"extraction","fields":{"name":"Sara Adel","contact.email":"sara@example.com","skills":["python","sql"]}}
+{"id":"doc-01","task":"classification","label":"invoice"}
+{"id":"doc-02","task":"classification","label":"cv"}
+{"id":"doc-03","task":"classification","label":"invoice"}
+{"id":"doc-04","task":"classification","label":"email"}
+{"id":"q-01","task":"retrieval","expected":["finance_01_invoice_approval.txt"],"max_level":2}
+{"id":"q-02","task":"retrieval","expected":["hr_01_leave_attendance.txt"],"max_level":1}
+{"id":"q-03","task":"retrieval","expected":["company_01_hybrid_work_conduct.txt"],"max_level":1}
+{"id":"a-01","task":"answer","should_refuse":false}
+{"id":"a-02","task":"answer","should_refuse":true}

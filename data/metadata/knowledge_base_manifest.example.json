@@ -1,0 +1,43 @@
+{
+  "_note": "EXAMPLE FILE - copy to knowledge_base_manifest.json and fill it with the real documents. P6 owns this file; the backend reads it in GET /admin/knowledge-bases. Fields: domain (hr|finance|company), collection (hr_kb|finance_kb|company_kb), documents[].path (relative to the repo), title, access_level (L1..L4).",
+  "knowledge_bases": [
+    {
+      "domain": "hr",
+      "collection": "hr_kb",
+      "documents": [
+        {
+          "path": "data/knowledge_bases/hr/leave_policy.md",
+          "title": "سياسة الإجازات",
+          "access_level": "L1"
+        },
+        {
+          "path": "data/knowledge_bases/hr/salary_bands.md",
+          "title": "شرائح الرواتب",
+          "access_level": "L3"
+        }
+      ]
+    },
+    {
+      "domain": "finance",
+      "collection": "finance_kb",
+      "documents": [
+        {
+          "path": "data/knowledge_bases/finance/expense_policy.md",
+          "title": "سياسة المصروفات",
+          "access_level": "L2"
+        }
+      ]
+    },
+    {
+      "domain": "company",
+      "collection": "company_kb",
+      "documents": [
+        {
+          "path": "data/knowledge_bases/company/about.md",
+          "title": "نبذة عن الشركة",
+          "access_level": "L1"
+        }
+      ]
+    }
+  ]
+}

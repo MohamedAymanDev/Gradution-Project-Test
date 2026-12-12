@@ -1,0 +1,17 @@
+1. index before any upload: {"backend": "qdrant", "location": "/tmp/agentica-proof-x37mep34/qdrant", "chunks": 0, "by_domain": {"company": 0, "finance": 0, "hr": 0}, "embedder": "hashing", "error": ""}
+2. upload contract -> {"chunk_count": 4, "indexed": true, "index_backend": "qdrant", "embedder": "hashing"}
+3. upload invoice  -> {"chunk_count": 2, "indexed": true, "index_backend": "qdrant", "embedder": "hashing"}
+4. index after uploads: {"backend": "qdrant", "location": "/tmp/agentica-proof-x37mep34/qdrant", "chunks": 6, "by_domain": {"company": 0, "finance": 6, "hr": 0}, "embedder": "hashing", "error": ""}
+5. document detail: chunks = 4 | first chunk: "Record: delivery_agreement.txt (generic)\nRaw preview: DELIVERY AGREEMENT - ADDENDUM 4\n\nVendor: Nile Logistics LLC\nContract reference: CT-2026-114\nSigned: 2026-0"
+6. Q: How many business days does the vendor have to deliver?
+   status=success confidence=0.6944
+   answer: The vendor delivers every shipment within four business days of the purchase Late deliveries carry a penalty of two percent of the order value Record: delivery_agreement.txt (generic)
+   sources: [{"source": "delivery_agreement.txt", "doc_id": "42c76828-4f6f-4747-b3c8-42ad2fc833f9", "origin": "upload"}, {"source": "finance_01_invoice_approval.txt", "doc_id": "", "origin": "knowledge_base"}, {"source": "finance_02_travel_expenses.txt", "doc_id": "", "origin": "knowledge_base"}]
+6. Q: What is the total amount due on invoice INV-2026-0912?
+   status=success confidence=0.8333
+   answer: Record: invoice_INV-2026-0912.txt (invoice) Invoice number: INV-2026-0912 Total amount due: 1,368.00 USD
+   sources: [{"source": "invoice_INV-2026-0912.txt", "doc_id": "c3c988f9-480b-45e2-9fe3-05a24b259a38", "origin": "upload"}, {"source": "finance_01_invoice_approval.txt", "doc_id": "", "origin": "knowledge_base"}, {"source": "delivery_agreement.txt", "doc_id": "42c76828-4f6f-4747-b3c8-42ad2fc833f9", "origin": "upload"}]
+7. vector search at clearance 1: []
+7. vector search at clearance 2: [{"score": 0.312, "source": "delivery_agreement.txt", "origin": "upload"}, {"score": 0.277, "source": "delivery_agreement.txt", "origin": "upload"}, {"score": 0.199, "source": "delivery_agreement.txt", "origin": "upload"}]
+8. index stats: {"backend": "qdrant", "location": "/tmp/agentica-proof-x37mep34/qdrant", "chunks": 6, "by_domain": {"company": 0, "finance": 6, "hr": 0}}
+proof finished

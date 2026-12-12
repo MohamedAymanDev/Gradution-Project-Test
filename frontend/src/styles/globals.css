@@ -1,0 +1,223 @@
+/* Self-Hosted Official Typography (PD-01 + PD-06 — Weights 400, 500, 600, 700) */
+@import "@fontsource/plus-jakarta-sans/400.css";
+@import "@fontsource/plus-jakarta-sans/500.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/500.css";
+@import "@fontsource/jetbrains-mono/600.css";
+@import "@fontsource/jetbrains-mono/700.css";
+@import "@fontsource/ibm-plex-sans-arabic/400.css";
+@import "@fontsource/ibm-plex-sans-arabic/500.css";
+@import "@fontsource/ibm-plex-sans-arabic/600.css";
+@import "@fontsource/ibm-plex-sans-arabic/700.css";
+
+/* Tailwind CSS v4 (Option B) + Verbatim Design Tokens */
+@import "tailwindcss";
+@import "./tokens.css";
+
+@theme inline {
+  /* shadcn/ui Semantic Bridge */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Official Brand Palette */
+  --color-navy-950: var(--ag-color-brand-navy-950);
+  --color-navy-900: var(--ag-color-brand-navy-900);
+  --color-navy-800: var(--ag-color-brand-navy-800);
+  --color-navy-700: var(--ag-color-brand-navy-700);
+  --color-navy: var(--ag-color-brand-navy-900);
+
+  --color-gold-700: var(--ag-color-brand-gold-700);
+  --color-gold-600: var(--ag-color-brand-gold-600);
+  --color-gold-500: var(--ag-color-brand-gold-500);
+  --color-gold-100: var(--ag-color-brand-gold-100);
+  --color-gold-text-on-tint: var(--ag-color-brand-gold-text-on-tint);
+  --color-gold: var(--ag-color-brand-gold-500);
+
+  --color-ivory-50: var(--ag-color-brand-ivory-50);
+  --color-ivory-100: var(--ag-color-brand-ivory-100);
+  --color-ivory-200: var(--ag-color-brand-ivory-200);
+  --color-ivory: var(--ag-color-brand-ivory-50);
+
+  --color-slate-brand-800: var(--ag-color-brand-slate-800);
+  --color-slate-brand-700: var(--ag-color-brand-slate-700);
+  --color-slate-brand-600: var(--ag-color-brand-slate-600);
+  --color-slate-brand-100: var(--ag-color-brand-slate-100);
+  --color-slate-brand-50: var(--ag-color-brand-slate-50);
+  --color-slate-brand: var(--ag-color-brand-slate-600);
+
+  /* Surface Tokens */
+  --color-surface-app: var(--ag-color-surface-app);
+  --color-surface-sidebar: var(--ag-color-surface-sidebar);
+  --color-surface-header: var(--ag-color-surface-header);
+  --color-surface-card: var(--ag-color-surface-card);
+  --color-surface-elevated: var(--ag-color-surface-elevated);
+  --color-surface-subtle: var(--ag-color-surface-subtle);
+  --color-surface-input: var(--ag-color-surface-input);
+  --color-surface-hover: var(--ag-color-surface-hover);
+  --color-surface-selected: var(--ag-color-surface-selected);
+  --color-surface-dark-card: var(--ag-color-surface-dark-card);
+  --color-surface-disabled: var(--ag-color-surface-disabled);
+  --color-surface-scrim: var(--ag-color-surface-scrim);
+
+  /* Border Tokens (v3/v4 Parity: border-border-token-*, ring-border-token-*) */
+  --color-border-token-subtle: var(--ag-color-border-subtle);
+  --color-border-token-default: var(--ag-color-border-default);
+  --color-border-token-input: var(--ag-color-border-input);
+  --color-border-token-strong: var(--ag-color-border-strong);
+  --color-border-token-dark: var(--ag-color-border-dark);
+  --color-border-token-gold: var(--ag-color-border-gold);
+  --color-border-token-focus-light: var(--ag-color-border-focus-light);
+  --color-border-token-focus-dark: var(--ag-color-border-focus-dark);
+
+  /* Text / Foreground Tokens (v3/v4 Parity: text-fg-*) */
+  --color-fg-primary: var(--ag-color-text-primary);
+  --color-fg-secondary: var(--ag-color-text-secondary);
+  --color-fg-muted: var(--ag-color-text-muted);
+  --color-fg-disabled: var(--ag-color-text-disabled);
+  --color-fg-link: var(--ag-color-text-link);
+  --color-fg-inverse: var(--ag-color-text-inverse);
+  --color-fg-inverse-muted: var(--ag-color-text-inverse-muted);
+  --color-fg-gold-accent: var(--ag-color-text-gold-accent);
+
+  /* Semantic Status Tokens */
+  --color-status-success-fg: var(--ag-color-success-fg);
+  --color-status-success-base: var(--ag-color-success-base);
+  --color-status-success-bg: var(--ag-color-success-bg);
+  --color-status-success-border: var(--ag-color-success-border);
+  --color-status-warning-fg: var(--ag-color-warning-fg);
+  --color-status-warning-base: var(--ag-color-warning-base);
+  --color-status-warning-bg: var(--ag-color-warning-bg);
+  --color-status-warning-border: var(--ag-color-warning-border);
+  --color-status-error-fg: var(--ag-color-error-fg);
+  --color-status-error-base: var(--ag-color-error-base);
+  --color-status-error-hover: var(--ag-color-error-hover);
+  --color-status-error-active: var(--ag-color-error-active);
+  --color-status-error-bg: var(--ag-color-error-bg);
+  --color-status-error-border: var(--ag-color-error-border);
+  --color-status-info-fg: var(--ag-color-info-fg);
+  --color-status-info-base: var(--ag-color-info-base);
+  --color-status-info-bg: var(--ag-color-info-bg);
+  --color-status-info-border: var(--ag-color-info-border);
+  --color-status-neutral-fg: var(--ag-color-neutral-fg);
+  --color-status-neutral-base: var(--ag-color-neutral-base);
+  --color-status-neutral-bg: var(--ag-color-neutral-bg);
+  --color-status-neutral-border: var(--ag-color-neutral-border);
+  --color-status-disabled-fg: var(--ag-color-disabled-fg);
+  --color-status-disabled-bg: var(--ag-color-disabled-bg);
+  --color-status-disabled-border: var(--ag-color-disabled-border);
+
+  /* Data Visualization Tokens */
+  --color-chart-1: var(--ag-color-chart-1);
+  --color-chart-2: var(--ag-color-chart-2);
+  --color-chart-3: var(--ag-color-chart-3);
+  --color-chart-4: var(--ag-color-chart-4);
+  --color-chart-5: var(--ag-color-chart-5);
+  --color-chart-6: var(--ag-color-chart-6);
+  --color-chart-other: var(--ag-color-chart-other);
+  --color-chart-gridline: var(--ag-color-chart-gridline);
+  --color-chart-axis-tick: var(--ag-color-chart-axis-tick);
+
+  /* Typography */
+  --font-display: var(--ag-font-display);
+  --font-sans: var(--ag-font-sans);
+  --font-mono: var(--ag-font-mono);
+
+  /* Radii (Locked via tokens.css: --ag-radius-md = 8px, --ag-radius-lg = 12px) */
+  --radius-xs: var(--ag-radius-xs);
+  --radius-sm: var(--ag-radius-sm);
+  --radius-md: var(--ag-radius-md);
+  --radius-lg: var(--ag-radius-lg);
+  --radius-xl: var(--ag-radius-xl);
+
+  /* Shadows */
+  --shadow-ag-xs: var(--ag-shadow-xs);
+  --shadow-ag-sm: var(--ag-shadow-sm);
+  --shadow-ag-md: var(--ag-shadow-md);
+  --shadow-ag-lg: var(--ag-shadow-lg);
+
+  /* Layout Dimensions */
+  --spacing-sidebar: 256px;
+  --spacing-sidebar-collapsed: 72px;
+  --spacing-header: 64px;
+}
+
+/* Tailwind v4 Motion Duration Utilities */
+@utility duration-ag-instant {
+  transition-duration: var(--ag-motion-duration-instant);
+}
+@utility duration-ag-fast {
+  transition-duration: var(--ag-motion-duration-fast);
+}
+@utility duration-ag-normal {
+  transition-duration: var(--ag-motion-duration-normal);
+}
+@utility duration-ag-moderate {
+  transition-duration: var(--ag-motion-duration-moderate);
+}
+@utility duration-ag-chart {
+  transition-duration: var(--ag-motion-duration-chart);
+}
+
+/* Native z-60 (toast) & z-70 (tooltip) utilities remain supported via Tailwind v4 + explicit fallback utilities */
+@utility z-60 {
+  z-index: 60;
+}
+@utility z-70 {
+  z-index: 70;
+}
+
+@layer base {
+  /* Scroll offset protecting focus rings from sticky 64px header (WCAG 2.2 SC 2.4.11) */
+  html {
+    scroll-padding-top: 80px;
+  }
+
+  body {
+    background-color: var(--ag-color-surface-app);
+    color: var(--ag-color-text-primary);
+    font-family: var(--ag-font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Arabic Cursive Shaping Protection (PD-06): unlayered so utilities cannot override Arabic ligature safety */
+:lang(ar),
+[dir="rtl"],
+:dir(rtl) {
+  letter-spacing: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

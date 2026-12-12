@@ -1,0 +1,118 @@
+{
+  "knowledge_bases": [
+    {
+      "domain": "hr",
+      "collection": "hr_kb",
+      "default_access_level": "L1",
+      "department": "hr",
+      "documents": [
+        {
+          "path": "data/knowledge_bases/hr/hr_01_leave_attendance.md",
+          "title": "Leave and attendance policy",
+          "access_level": "L1",
+          "department": "hr",
+          "document_type": "policy",
+          "effective_date": "2026-01-10",
+          "source": "synthetic test data"
+        },
+        {
+          "path": "data/knowledge_bases/hr/hr_02_recruitment_onboarding.md",
+          "title": "Recruitment and onboarding procedure",
+          "access_level": "L2",
+          "department": "hr",
+          "document_type": "procedure",
+          "effective_date": "2026-02-15",
+          "source": "synthetic test data"
+        },
+        {
+          "path": "data/knowledge_bases/hr/hr_03_performance_promotion.md",
+          "title": "Performance review and promotion policy",
+          "access_level": "L3",
+          "department": "hr",
+          "document_type": "policy",
+          "effective_date": "2026-03-10",
+          "source": "synthetic test data"
+        },
+        {
+          "path": "data/knowledge_bases/hr/hr_04_executive_compensation.md",
+          "title": "Executive compensation guideline",
+          "access_level": "L4",
+          "department": "hr",
+          "document_type": "confidential_guideline",
+          "effective_date": "2026-04-05",
+          "source": "synthetic test data"
+        }
+      ]
+    },
+    {
+      "domain": "finance",
+      "collection": "finance_kb",
+      "default_access_level": "L1",
+      "department": "finance",
+      "documents": [
+        {
+          "path": "data/knowledge_bases/finance/finance_01_invoice_approval.md",
+          "title": "Invoice approval policy",
+          "access_level": "L2",
+          "department": "finance",
+          "document_type": "policy",
+          "effective_date": "2026-01-15",
+          "source": "synthetic test data"
+        },
+        {
+          "path": "data/knowledge_bases/finance/finance_02_travel_expenses.md",
+          "title": "Travel expenses policy",
+          "access_level": "L1",
+          "department": "finance",
+          "document_type": "policy",
+          "effective_date": "2026-02-01",
+          "source": "synthetic test data"
+        },
+        {
+          "path": "data/knowledge_bases/finance/finance_03_procurement_vendors.md",
+          "title": "Procurement and vendor procedure",
+          "access_level": "L3",
+          "department": "finance",
+          "document_type": "procedure",
+          "effective_date": "2026-03-01",
+          "source": "synthetic test data"
+        },
+        {
+          "path": "data/knowledge_bases/finance/finance_04_executive_budget_audit.md",
+          "title": "Executive budget and audit guideline",
+          "access_level": "L4",
+          "department": "finance",
+          "document_type": "confidential_guideline",
+          "effective_date": "2026-04-01",
+          "source": "synthetic test data"
+        }
+      ]
+    },
+    {
+      "domain": "company",
+      "collection": "company_kb",
+      "default_access_level": "L1",
+      "department": "company",
+      "documents": [
+        {
+          "path": "data/knowledge_bases/company/general_01_hybrid_work_conduct.md",
+          "title": "Hybrid work and conduct handbook",
+          "access_level": "L1",
+          "department": "company",
+          "document_type": "handbook",
+          "effective_date": "2026-01-05",
+          "source": "synthetic test data"
+        },
+        {
+          "path": "data/knowledge_bases/company/general_02_it_security_acceptable_use.md",
+          "title": "IT security acceptable use policy",
+          "access_level": "L2",
+          "department": "company",
+          "document_type": "policy",
+          "effective_date": "2026-02-20",
+          "source": "synthetic test data"
+        }
+      ]
+    }
+  ]
+}

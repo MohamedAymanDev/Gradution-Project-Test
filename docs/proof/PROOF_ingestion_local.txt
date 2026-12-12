@@ -1,0 +1,17 @@
+1. index before any upload: {"backend": "local", "location": "/tmp/agentica-proof-bzg98g3k/local_index", "chunks": 0, "by_domain": {"company": 0, "finance": 0, "hr": 0}, "embedder": "hashing", "error": ""}
+2. upload contract -> {"chunk_count": 4, "indexed": true, "index_backend": "local", "embedder": "hashing"}
+3. upload invoice  -> {"chunk_count": 2, "indexed": true, "index_backend": "local", "embedder": "hashing"}
+4. index after uploads: {"backend": "local", "location": "/tmp/agentica-proof-bzg98g3k/local_index", "chunks": 6, "by_domain": {"company": 0, "finance": 6, "hr": 0}, "embedder": "hashing", "error": ""}
+5. document detail: chunks = 4 | first chunk: "Record: delivery_agreement.txt (generic)\nRaw preview: DELIVERY AGREEMENT - ADDENDUM 4\n\nVendor: Nile Logistics LLC\nContract reference: CT-2026-114\nSigned: 2026-0"
+6. Q: How many business days does the vendor have to deliver?
+   status=success confidence=0.6944
+   answer: The vendor delivers every shipment within four business days of the purchase Late deliveries carry a penalty of two percent of the order value Record: delivery_agreement.txt (generic)
+   sources: [{"source": "delivery_agreement.txt", "doc_id": "fdb30a80-844b-438a-bc2e-9d54abdd0698", "origin": "upload"}, {"source": "finance_01_invoice_approval.txt", "doc_id": "", "origin": "knowledge_base"}, {"source": "finance_02_travel_expenses.txt", "doc_id": "", "origin": "knowledge_base"}]
+6. Q: What is the total amount due on invoice INV-2026-0912?
+   status=success confidence=0.8333
+   answer: Record: invoice_INV-2026-0912.txt (invoice) Invoice number: INV-2026-0912 Total amount due: 1,368.00 USD
+   sources: [{"source": "invoice_INV-2026-0912.txt", "doc_id": "91426b2f-9fb4-4539-96a5-c698d2cb18ea", "origin": "upload"}, {"source": "finance_01_invoice_approval.txt", "doc_id": "", "origin": "knowledge_base"}, {"source": "delivery_agreement.txt", "doc_id": "fdb30a80-844b-438a-bc2e-9d54abdd0698", "origin": "upload"}]
+7. vector search at clearance 1: []
+7. vector search at clearance 2: [{"score": 0.312, "source": "delivery_agreement.txt", "origin": "upload"}, {"score": 0.277, "source": "delivery_agreement.txt", "origin": "upload"}, {"score": 0.199, "source": "delivery_agreement.txt", "origin": "upload"}]
+8. index stats: {"backend": "local", "location": "/tmp/agentica-proof-bzg98g3k/local_index", "chunks": 6, "by_domain": {"company": 0, "finance": 6, "hr": 0}}
+proof finished

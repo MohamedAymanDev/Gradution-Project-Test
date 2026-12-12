@@ -1,0 +1,22 @@
+NILE OFFICE SUPPLIES CO.
+12 El Tahrir Street, Dokki, Giza, Egypt
+VAT No: 402-118-773
+
+INVOICE
+
+Invoice No: INV-2026-0142
+Invoice Date: 14/11/2026
+Due Date: 14/12/2026
+Vendor: Nile Office Supplies Co.
+Customer: AGENTICA Solutions
+
+Description                      Qty    Unit Price      Amount
+A4 paper box                      20        250.00     5,000.00
+Toner cartridge HP 26A            10        780.00     7,800.00
+Whiteboard marker pack            15         80.00     1,200.00
+
+Subtotal                                                 14,000.00
+VAT 14%                                                   1,960.00
+Total Due                                                15,960.00 EGP
+
+Payment terms: 30 days from invoice date.

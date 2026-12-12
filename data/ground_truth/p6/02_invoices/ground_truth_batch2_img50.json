@@ -1,0 +1,3119 @@
+[
+  {
+    "document_id": "invoice_051",
+    "source_file": "invoice_051.jpg",
+    "invoice_number": "84652373",
+    "issue_date": "2021-02-23",
+    "seller_tax_id": "991-72-5826",
+    "client_tax_id": "937-70-8530",
+    "seller_iban": "GB91IYX005542456978150",
+    "net_total": 211.77,
+    "vat_amount": 21.18,
+    "total": 232.95,
+    "line_items": [
+      {
+        "description": "Stemware Rack Display Kitchen Wine Glass Holder Bottle Carbon Steel Free Punch",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 42.32,
+        "net_worth": 42.32,
+        "vat_rate": 10,
+        "gross_worth": 46.55
+      },
+      {
+        "description": "VTG (4) 7 Ounce Since 1852 Milk Bottle Wine Carafe Juice Glass with Cork Lids",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 14.0,
+        "net_worth": 14.0,
+        "vat_rate": 10,
+        "gross_worth": 15.4
+      },
+      {
+        "description": "Vintage Crystal Red Wine Glasses NOS West Germany 1983 6 10 ounce elegant stems",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 35.45,
+        "net_worth": 35.45,
+        "vat_rate": 10,
+        "gross_worth": 39.0
+      },
+      {
+        "description": "3 Ikea Stainless Steel 4-bottle Wine Rack 300.557.60 - great condition gift it!",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 25.0,
+        "net_worth": 100.0,
+        "vat_rate": 10,
+        "gross_worth": 110.0
+      },
+      {
+        "description": "Lolita \"Wine Bouquet\" Hand Painted and Decorated Wine Glass NIB",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 20.0,
+        "net_worth": 20.0,
+        "vat_rate": 10,
+        "gross_worth": 22.0
+      }
+    ],
+    "vendor": "Nguyen-Roach",
+    "vendor_address": "247 David Highway, Lake John, WV 84178",
+    "client": "Clark-Foster",
+    "client_address": "77477 Troy Cliff Apt. 853, Washingtonbury, MS 78346",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_052",
+    "source_file": "invoice_052.jpg",
+    "invoice_number": "46920651",
+    "issue_date": "2015-11-15",
+    "seller_tax_id": "903-73-3000",
+    "client_tax_id": "947-82-8284",
+    "seller_iban": "GB71AYTX61593300702772",
+    "net_total": 386.6,
+    "vat_amount": 38.66,
+    "total": 425.26,
+    "line_items": [
+      {
+        "description": "NEW 6 Pcs Rabbit Wine Opener Set With Accessories Tools Gift Box #A16",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 19.95,
+        "net_worth": 79.8,
+        "vat_rate": 10,
+        "gross_worth": 87.78
+      },
+      {
+        "description": "Alcoholmeter Alcohol Meter Wine 0-100%+Thermometer Set Bar Tools Vintage Tester",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 14.08,
+        "net_worth": 42.24,
+        "vat_rate": 10,
+        "gross_worth": 46.46
+      },
+      {
+        "description": "Vintage Metal Art Sculpture Carving Chef Wine Bottle Holder and Display Tin Chef",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 25.98,
+        "net_worth": 103.92,
+        "vat_rate": 10,
+        "gross_worth": 114.31
+      },
+      {
+        "description": "Grand Reserve Wine Bottle Opener, Bar Stand, Table Top Cork Puller",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 39.99,
+        "net_worth": 79.98,
+        "vat_rate": 10,
+        "gross_worth": 87.98
+      },
+      {
+        "description": "Wine Opener Accessories Gift Tools Set with Waiters Corkscrew Opener 5 Piece*",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": null,
+        "net_worth": 11.71,
+        "vat_rate": 10,
+        "gross_worth": 12.88
+      },
+      {
+        "description": "(2) stacking Metal 8 Wine bottle holder Storage Rack, 8 bottles counter Display",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 16.99,
+        "net_worth": 16.99,
+        "vat_rate": 10,
+        "gross_worth": 18.69
+      },
+      {
+        "description": "De HOME ESSENTIALS GRADIENT STEMLESS WINE GLASSES SET OF 4 20 FL OZ (591 ml) NEW",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 12.99,
+        "net_worth": 51.96,
+        "vat_rate": 10,
+        "gross_worth": 57.16
+      }
+    ],
+    "vendor": "Powell Ltd",
+    "vendor_address": "008 Gallagher Unions, South Brettton, FL 39360",
+    "client": "Clark, Brown and Jones",
+    "client_address": "252 Courtney Motorway, North Laurie, DC 43805",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_053",
+    "source_file": "invoice_053.jpg",
+    "invoice_number": "13367493",
+    "issue_date": "2012-02-21",
+    "seller_tax_id": "926-79-2155",
+    "client_tax_id": "912-97-1608",
+    "seller_iban": "GB79WHIU45376170748238",
+    "net_total": 449.9,
+    "vat_amount": 44.99,
+    "total": 494.89,
+    "line_items": [
+      {
+        "description": "Escada Long Black Dress SZ 40 100% Silk Lining",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 74.99,
+        "net_worth": 299.96,
+        "vat_rate": 10,
+        "gross_worth": 329.96
+      },
+      {
+        "description": "Boden Size 8 US Green & Navy Dark Blue Belted Midi Wool Knit Sweater Fall Dress",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 35.0,
+        "net_worth": 70.0,
+        "vat_rate": 10,
+        "gross_worth": 77.0
+      },
+      {
+        "description": "J crew mercantile Knitted Tweed Dress Size 4 Black And White",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 26.0,
+        "net_worth": 26.0,
+        "vat_rate": 10,
+        "gross_worth": 28.6
+      },
+      {
+        "description": "NEW NWT OPEN BACK XHILERATION PLUM LACY DRESS WOMENS SIZE MEDIUM 10/12",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 2.99,
+        "net_worth": 14.95,
+        "vat_rate": 10,
+        "gross_worth": 16.45
+      },
+      {
+        "description": "Bcbgeneration Black Sleeveless Lace Back Cut Out Dress Sz 2",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 2.99,
+        "net_worth": 2.99,
+        "vat_rate": 10,
+        "gross_worth": 3.29
+      },
+      {
+        "description": "Papaya Floral Dress Medium Blue White",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 9.0,
+        "net_worth": 36.0,
+        "vat_rate": 10,
+        "gross_worth": 39.6
+      }
+    ],
+    "vendor": "Terry, Crawford and Vega",
+    "vendor_address": "2744 Olson Extension Suite, Lake Edward, VA 62672",
+    "client": "Martin-Schmidt",
+    "client_address": "147 726 Mills Island Apt. 702, Randyville, MA 40113",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_054",
+    "source_file": "invoice_054.jpg",
+    "invoice_number": "74184749",
+    "issue_date": "2015-03-07",
+    "seller_tax_id": "963-86-0433",
+    "client_tax_id": "990-98-8702",
+    "seller_iban": "GB69IFZX47543651270054",
+    "net_total": 2.99,
+    "vat_amount": 0.3,
+    "total": 3.29,
+    "line_items": [
+      {
+        "description": "Stemless wine glass Etched coordinates of Myakka River State Park, Very Good",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 2.99,
+        "net_worth": 2.99,
+        "vat_rate": 10,
+        "gross_worth": 3.29
+      }
+    ],
+    "vendor": "Klein and Sons",
+    "vendor_address": "Unit 6028 Box 0366, DPO AP 38632",
+    "client": "Liu-Perry",
+    "client_address": "6914 Carolyn Circle, Eugenefort, VA 31831",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_055",
+    "source_file": "invoice_055.jpg",
+    "invoice_number": "16499996",
+    "issue_date": "2019-05-05",
+    "seller_tax_id": "956-84-2083",
+    "client_tax_id": "923-84-5244",
+    "seller_iban": "GB64PEZD24221118107054",
+    "net_total": 19.5,
+    "vat_amount": 1.95,
+    "total": 21.45,
+    "line_items": [
+      {
+        "description": "fire los angeles dress Medium",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 6.5,
+        "net_worth": 19.5,
+        "vat_rate": 10,
+        "gross_worth": 21.45
+      }
+    ],
+    "vendor": "Nichols-Powell",
+    "vendor_address": "19796 Lauren Courts, Watkinsview, VA 84637",
+    "client": "Ballard-Henry",
+    "client_address": "USNS Brown, FPO AE 78346",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_056",
+    "source_file": "invoice_056.jpg",
+    "invoice_number": "15203117",
+    "issue_date": "2019-05-10",
+    "seller_tax_id": "903-87-8854",
+    "client_tax_id": "933-80-9316",
+    "seller_iban": "GB12YIHU88023545549081",
+    "net_total": 23.2,
+    "vat_amount": 2.32,
+    "total": 25.52,
+    "line_items": [
+      {
+        "description": "boys shoes size 5",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 5.8,
+        "net_worth": 23.2,
+        "vat_rate": 10,
+        "gross_worth": 25.52
+      }
+    ],
+    "vendor": "Gutierrez, Shah and Davis",
+    "vendor_address": "11259 Heidi Haven, West Erik, DE 14910",
+    "client": "Howell, Bryant and Martinez",
+    "client_address": "120 Martinez Gardens Suite 075, Nicholasmouth, MS 36786",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_057",
+    "source_file": "invoice_057.jpg",
+    "invoice_number": "77522687",
+    "issue_date": "2019-05-14",
+    "seller_tax_id": "976-94-0858",
+    "client_tax_id": "974-81-1540",
+    "seller_iban": "GB80BDW000859966448115",
+    "net_total": 43183.99,
+    "vat_amount": 4318.4,
+    "total": 47502.39,
+    "line_items": [
+      {
+        "description": "6'x3' Marble Counter Height Dining Table Top Multi Inlay Furniture Decor E955A",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 5469.38,
+        "net_worth": 16408.14,
+        "vat_rate": 10,
+        "gross_worth": 18048.95
+      },
+      {
+        "description": "6'x3' Multi Pietra Dura Design Marble Dining Room Table Top Furniture Decor E764",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 5355.17,
+        "net_worth": 26775.85,
+        "vat_rate": 10,
+        "gross_worth": 29453.44
+      }
+    ],
+    "vendor": "Smith, Page and Ross",
+    "vendor_address": "14891 Wong Common Suite, Port Charlesfort, ID 79070",
+    "client": "Powers LLC",
+    "client_address": "135 84169 Taylor Pine Apt. 088, East Sean, RI 05084",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_058",
+    "source_file": "invoice_058.jpg",
+    "invoice_number": "15318030",
+    "issue_date": "2012-05-10",
+    "seller_tax_id": "912-70-8394",
+    "client_tax_id": "964-77-7796",
+    "seller_iban": "GB87BGNV56238888427880",
+    "net_total": 2282.91,
+    "vat_amount": 228.29,
+    "total": 2511.2,
+    "line_items": [
+      {
+        "description": "10\"' Cuphead Game Soft Plush Doll Cuphead Mugman Mecup Brocup kids Gift US Stock",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 26.99,
+        "net_worth": 107.96,
+        "vat_rate": 10,
+        "gross_worth": 118.76
+      },
+      {
+        "description": "Sketchers Energy Lights Boys Black Canvas Size 4 With Charging Cable",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 12.0,
+        "net_worth": 36.0,
+        "vat_rate": 10,
+        "gross_worth": 39.6
+      },
+      {
+        "description": "Nautica Kids Boys Navy & Red with White Rubber Sole Running Sneakers Shoes US 10",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 500.0,
+        "net_worth": 2000.0,
+        "vat_rate": 10,
+        "gross_worth": 2200.0
+      },
+      {
+        "description": "Native Charley White Sandals~Size Infant/Child 6~Boys/Girls~Very Good Condition",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 13.0,
+        "net_worth": 39.0,
+        "vat_rate": 10,
+        "gross_worth": 42.9
+      },
+      {
+        "description": "Vizari Youth Boys Treviso Indoor JNR Soccer Shoes 1.5 Black Silver #93261 NEW",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 19.99,
+        "net_worth": 99.95,
+        "vat_rate": 10,
+        "gross_worth": 109.94
+      }
+    ],
+    "vendor": "Cantu, Livingston and Baker",
+    "vendor_address": "2445 Wheeler Via Suite 600, Alyssaview, WI 95685",
+    "client": "Mosley, Ortega and Lynch",
+    "client_address": "08439 Shannon Plain Apt. 765, Port Josephstad, MS 26740",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_059",
+    "source_file": "invoice_059.jpg",
+    "invoice_number": "62256280",
+    "issue_date": "2020-11-08",
+    "seller_tax_id": "989-81-3221",
+    "client_tax_id": "912-76-2889",
+    "seller_iban": "GB76VXWW63968024546133",
+    "net_total": 2700.0,
+    "vat_amount": 270.0,
+    "total": 2970.0,
+    "line_items": [
+      {
+        "description": "Yilong 1'x1.5' 400Lines Area Rug High Density Hand knotted Silk Carpet 221H",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 540.0,
+        "net_worth": 2700.0,
+        "vat_rate": 10,
+        "gross_worth": 2970.0
+      }
+    ],
+    "vendor": "Myers Inc",
+    "vendor_address": "41819 Garrett Pass Suite, New Bryan, NC 40626",
+    "client": "Cook-Smith",
+    "client_address": "517 88740 Tyler Meadow Suite 201, Garciamouth, KY 01739",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_060",
+    "source_file": "invoice_060.jpg",
+    "invoice_number": "99935945",
+    "issue_date": "2014-03-19",
+    "seller_tax_id": "983-82-7590",
+    "client_tax_id": "907-98-7397",
+    "net_total": 1226.44,
+    "vat_amount": 122.64,
+    "total": 1349.08,
+    "line_items": [
+      {
+        "description": "Sitting Deer Wine Bottle Holder Decoration New",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 30.88,
+        "net_worth": 123.52,
+        "vat_rate": 10,
+        "gross_worth": 135.87
+      },
+      {
+        "description": "Press Wine 20L Fruit Cider Apple Crusher Juice Grape Stainless Maker Grapes New",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 299.0,
+        "net_worth": 897.0,
+        "vat_rate": 10,
+        "gross_worth": 986.7
+      },
+      {
+        "description": "Brand new Cuisinart CWO-25 Electric Wine Opener, Stainless Steel",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 20.0,
+        "net_worth": 60.0,
+        "vat_rate": 10,
+        "gross_worth": 66.0
+      },
+      {
+        "description": "Outdoor Wine Glass Beer Holder To Armrest With Attachments Red Wine Base _yoxq",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 11.44,
+        "net_worth": 34.32,
+        "vat_rate": 10,
+        "gross_worth": 37.75
+      },
+      {
+        "description": "NEW Oak Barrel Wooden Barrel for Storage Aging Wine Whiskey Spirits Wine Barrel",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 27.9,
+        "net_worth": 111.6,
+        "vat_rate": 10,
+        "gross_worth": 122.76
+      }
+    ],
+    "vendor": "Fox-Reeves",
+    "vendor_address": "83481 Tracy Neck, Lake Eddieburgh, LA 08023",
+    "client": "Myers PLC",
+    "client_address": "80956 Bob Mission, Michelleside, DC 87406",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_061",
+    "source_file": "invoice_061.jpg",
+    "invoice_number": "61527431",
+    "issue_date": "2016-08-24",
+    "seller_tax_id": "930-78-8015",
+    "client_tax_id": "963-72-6837",
+    "net_total": 9381.0,
+    "vat_amount": 938.1,
+    "total": 10319.1,
+    "line_items": [
+      {
+        "description": "18\" Marble White Top Chess Table Handmade Collectible Black Friday Gift Décor",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 561.0,
+        "net_worth": 2805.0,
+        "vat_rate": 10,
+        "gross_worth": 3085.5
+      },
+      {
+        "description": "4'x2' Marble Black Center Top Table Mosaic Gemstone Patio Art Black Friday Gift",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 3288.0,
+        "net_worth": 6576.0,
+        "vat_rate": 10,
+        "gross_worth": 7233.6
+      }
+    ],
+    "vendor": "Mckay Inc",
+    "vendor_address": "605 Christian Way, East Andrewton, NJ 45785",
+    "client": "Gilbert, Guerrero and Johnson",
+    "client_address": "5003 Lambert Crossing Suite 099, Lake Kayleeport, NJ 80905",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_062",
+    "source_file": "invoice_062.jpg",
+    "invoice_number": "82786776",
+    "issue_date": "2018-09-26",
+    "seller_tax_id": "971-78-6871",
+    "client_tax_id": "939-72-0115",
+    "seller_iban": "GB74LDIR35437456615996",
+    "net_total": 147.93,
+    "vat_amount": 14.79,
+    "total": 162.72,
+    "line_items": [
+      {
+        "description": "Nike Air Precision High-Top Basketball White/Black Shoes Boy's Size 7.5",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 4.99,
+        "net_worth": 4.99,
+        "vat_rate": 10,
+        "gross_worth": 5.49
+      },
+      {
+        "description": "Joma Youth Boy Supercopa 201 Soccer Cleats 4.5 Negro Verde Multitaco Black Green",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 19.99,
+        "net_worth": 59.97,
+        "vat_rate": 10,
+        "gross_worth": 65.97
+      },
+      {
+        "description": "Durango Lil' Little Kid Western Casual Western Purple Boys - Size2M",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 68.0,
+        "net_worth": 68.0,
+        "vat_rate": 10,
+        "gross_worth": 74.8
+      },
+      {
+        "description": "SEVENTEEN Semicolon Special Album [Photocard / Digi Pack Cover / Mini Card]",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 4.99,
+        "net_worth": 14.97,
+        "vat_rate": 10,
+        "gross_worth": 16.47
+      }
+    ],
+    "vendor": "Skinner-Molina",
+    "vendor_address": "PSC 6999, Box 6622, APO AE 40057",
+    "client": "Brown Ltd",
+    "client_address": "5208 Elizabeth Rapids Suite 596, Lake Cliffordchester, DC 82996",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_063",
+    "source_file": "invoice_063.jpg",
+    "invoice_number": "36051373",
+    "issue_date": "2015-04-07",
+    "seller_tax_id": "948-73-7398",
+    "client_tax_id": "936-95-7719",
+    "seller_iban": "GB68BAP089177734934881",
+    "net_total": 9835.41,
+    "vat_amount": 983.54,
+    "total": 10818.95,
+    "line_items": [
+      {
+        "description": "18\"x18\" Marble White Table Top Lapis Inlay Pietradura Floral Home Décor Art Gift",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 1188.45,
+        "net_worth": 1188.45,
+        "vat_rate": 10,
+        "gross_worth": 1307.3
+      },
+      {
+        "description": "Yellow Stone Royal Art Marble Dinning Table Top Round Garden Table Top 60 Inches",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 6756.0,
+        "net_worth": 6756.0,
+        "vat_rate": 10,
+        "gross_worth": 7431.6
+      },
+      {
+        "description": "Floral two seater fabric sofa",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 199.0,
+        "net_worth": 398.0,
+        "vat_rate": 10,
+        "gross_worth": 437.8
+      },
+      {
+        "description": "26\"x26\" Marble Black Top Coffee Table Inlay Floral Pietradura Art Christmas Gift",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 1489.0,
+        "net_worth": 1489.0,
+        "vat_rate": 10,
+        "gross_worth": 1637.9
+      },
+      {
+        "description": "1-4 Seater General Elastic Fabric Protector Sofa Covers Couch Slipcovers Stretch",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 0.99,
+        "net_worth": 3.96,
+        "vat_rate": 10,
+        "gross_worth": 4.36
+      }
+    ],
+    "vendor": "Cervantes, Carpenter and",
+    "vendor_address": "875 Ferrell Plains, Georgeberg, TN 37646",
+    "client": "Morse Holland, Lee and Kline",
+    "client_address": "180 John Springs Suite 534, Burgessland, RI 40270",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_064",
+    "source_file": "invoice_064.jpg",
+    "invoice_number": "92554836",
+    "issue_date": "2016-05-09",
+    "seller_tax_id": "982-75-2935",
+    "client_tax_id": "953-74-7706",
+    "seller_iban": "GB780BSQ25485728298283",
+    "net_total": 68.0,
+    "vat_amount": 6.8,
+    "total": 74.8,
+    "line_items": [
+      {
+        "description": "Calvin Klein dress 8 women blue/white",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 10.0,
+        "net_worth": 40.0,
+        "vat_rate": 10,
+        "gross_worth": 44.0
+      },
+      {
+        "description": "Betsey Johnson Black Solid Polyester Textured Shift Dress Sz 10",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 5.0,
+        "net_worth": 20.0,
+        "vat_rate": 10,
+        "gross_worth": 22.0
+      },
+      {
+        "description": "Shein Blue And White Striped Wrap Dress",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 8.0,
+        "net_worth": 8.0,
+        "vat_rate": 10,
+        "gross_worth": 8.8
+      }
+    ],
+    "vendor": "Oneill LLC",
+    "vendor_address": "342 Brittany Row Apt. 332, West Jesse, NV 11895",
+    "client": "Hawkins, Gomez and Moon",
+    "client_address": "70321 Cynthia Pines Suite 100, East Barbara, DC 80375",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_065",
+    "source_file": "invoice_065.jpg",
+    "invoice_number": "44456646",
+    "issue_date": "2015-03-21",
+    "seller_tax_id": "916-98-8677",
+    "client_tax_id": "940-84-8016",
+    "seller_iban": "GB48PIBU37974446029688",
+    "net_total": 287.36,
+    "vat_amount": 28.74,
+    "total": 316.1,
+    "line_items": [
+      {
+        "description": "crewcuts shoes",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 12.0,
+        "net_worth": 48.0,
+        "vat_rate": 10,
+        "gross_worth": 52.8
+      },
+      {
+        "description": "nickelodeon TMNT Teenage Mutant Ninja Turtles D LM R 6in Action Figure Kids Toy",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 42.98,
+        "net_worth": 85.96,
+        "vat_rate": 10,
+        "gross_worth": 94.56
+      },
+      {
+        "description": "Be Lands' End Kids Boys Snow Winter Boots Size 5 Blue Warm Zip Up Easy On Easy Off",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 9.5,
+        "net_worth": 28.5,
+        "vat_rate": 10,
+        "gross_worth": null
+      },
+      {
+        "description": "Under Armour KIDS' LOCKDOWN 4 BASKETBALL Black/Red/White Youth Sneakers: Sz 12k",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 19.99,
+        "net_worth": 99.95,
+        "vat_rate": 10,
+        "gross_worth": 109.94
+      },
+      {
+        "description": "SEVENTEEN Semicolon Special Album [Photocard / Digi Pack Cover / Mini Card]",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 4.99,
+        "net_worth": 24.95,
+        "vat_rate": 10,
+        "gross_worth": 27.45
+      }
+    ],
+    "vendor": "Austin and Sons",
+    "vendor_address": "9090 Thomas Route Apt., Johnsonburgh, IA 81799",
+    "client": "Delacruz, Hinton and Mckinney",
+    "client_address": "293 3867 Annette Tunnel, North Codybury, FL 61678",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_066",
+    "source_file": "invoice_066.jpg",
+    "invoice_number": "85930211",
+    "issue_date": "2012-08-02",
+    "seller_tax_id": "945-96-7535",
+    "client_tax_id": "945-97-1860",
+    "seller_iban": "GB45LJRK40212413595743",
+    "net_total": 21852.98,
+    "vat_amount": 2185.3,
+    "total": 24038.28,
+    "line_items": [
+      {
+        "description": "Round Rug Carpet For Living Room Decor Faux Fur Rugs Kids Room Long Plush Rugs",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 9.87,
+        "net_worth": 39.48,
+        "vat_rate": 10,
+        "gross_worth": 43.43
+      },
+      {
+        "description": "YILONG 6.56'x9.84' Blue Handknotted Silk Carpet Easy to Clean Indoor Rug YWX137A",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 4800.0,
+        "net_worth": 14400.0,
+        "vat_rate": 10,
+        "gross_worth": 15840.0
+      },
+      {
+        "description": "YILONG 4'x6' Yellow Handmade Carpet Dining Room Hand Knotted Silk Rugs 083B",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 3600.0,
+        "net_worth": 7200.0,
+        "vat_rate": 10,
+        "gross_worth": 7920.0
+      },
+      {
+        "description": "Nordic Cartoon Phoenix Carpets Kids Bedroom Area Rugs Parlor Anti-slip Mat Decor",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 13.66,
+        "net_worth": 68.3,
+        "vat_rate": 10,
+        "gross_worth": 75.13
+      },
+      {
+        "description": "Sun Series Modern Small Large Long Floor Carpet Area Rugs Various Size Soft Rug",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 36.3,
+        "net_worth": 145.2,
+        "vat_rate": 10,
+        "gross_worth": 159.72
+      }
+    ],
+    "vendor": "Torres, Martin and Robinson",
+    "vendor_address": "PSC 0061, Box 8260, APO AA 89747",
+    "client": "Jackson Group",
+    "client_address": "683 Adriana Station, Alexandertown, TN 95870",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_067",
+    "source_file": "invoice_067.jpg",
+    "invoice_number": "48765740",
+    "issue_date": "2017-06-22",
+    "seller_tax_id": "976-81-7379",
+    "client_tax_id": "997-81-1880",
+    "seller_iban": "GB18PZUY85453075246074",
+    "net_total": 574.54,
+    "vat_amount": 57.45,
+    "total": 631.99,
+    "line_items": [
+      {
+        "description": "J.Crew Collection Black & White sweater Dress sz S",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 30.0,
+        "net_worth": 30.0,
+        "vat_rate": 10,
+        "gross_worth": 33.0
+      },
+      {
+        "description": "DESIGNER MICHAEL KORS DRESS SIZE S",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 20.0,
+        "net_worth": 100.0,
+        "vat_rate": 10,
+        "gross_worth": 110.0
+      },
+      {
+        "description": "23 PAS DE CALAIS DRESS WOMENS SIZE 36",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 9.95,
+        "net_worth": 49.75,
+        "vat_rate": 10,
+        "gross_worth": 54.73
+      },
+      {
+        "description": "Boden black blue floral short sleeve dress size 6",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 36.99,
+        "net_worth": 147.96,
+        "vat_rate": 10,
+        "gross_worth": 162.76
+      },
+      {
+        "description": "Se Lulus Women's Black Bell Sleeve Floral Swing Dress Size S",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 22.95,
+        "net_worth": 45.9,
+        "vat_rate": 10,
+        "gross_worth": 50.49
+      },
+      {
+        "description": "Coolibar Sun Protection Tunic Dress Cover Up Size Small S Pink Pattern UPF 50",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 26.99,
+        "net_worth": 80.97,
+        "vat_rate": 10,
+        "gross_worth": 89.07
+      },
+      {
+        "description": "R&M; RICHARDS WOMAN’S BLUE PRINT LONG DRESS WITH SHRUG JACKET SIZE 18W NWT",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 29.99,
+        "net_worth": 119.96,
+        "vat_rate": 10,
+        "gross_worth": 131.96
+      }
+    ],
+    "vendor": "Avila Inc",
+    "vendor_address": "1657 Bruce Lakes Suite, North Debbieside, HI 45108",
+    "client": "Bowman-Davis",
+    "client_address": "192 68333 Laura Orchard, West Kathleen, IN 30289",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_068",
+    "source_file": "invoice_068.jpg",
+    "invoice_number": "64603610",
+    "issue_date": "2013-12-29",
+    "seller_tax_id": "983-90-3306",
+    "client_tax_id": "947-77-8708",
+    "net_total": 7463.71,
+    "vat_amount": 746.37,
+    "total": 8210.08,
+    "line_items": [
+      {
+        "description": "Living Room Mahal Floor Mat Oriental Wool Carpet 3x5 Floral Red Hand Knotted",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 310.0,
+        "net_worth": 1240.0,
+        "vat_rate": 10,
+        "gross_worth": 1364.0
+      },
+      {
+        "description": "Round Rug Carpets for Living Room Decor Kids Room Long Plush Rugs Bedroom Mats*",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 4.38,
+        "net_worth": 21.9,
+        "vat_rate": 10,
+        "gross_worth": 24.09
+      },
+      {
+        "description": "Yilong 2.5'x4' Hand Knotted Silk Garden Scene Rug Indoor Oriental Carpet 352B",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 2000.0,
+        "net_worth": 6000.0,
+        "vat_rate": 10,
+        "gross_worth": 6600.0
+      },
+      {
+        "description": "3D Modern Printing Flower Carpet Non Slip Area Rug Living Room Floor Door Mat",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 11.71,
+        "net_worth": 11.71,
+        "vat_rate": 10,
+        "gross_worth": 12.88
+      },
+      {
+        "description": "Egg Shape Area Rugs Soft Cotton Carpet Floor Mat for Kids Study Playroom",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 29.43,
+        "net_worth": 58.86,
+        "vat_rate": 10,
+        "gross_worth": 64.75
+      },
+      {
+        "description": "Rectangle Area Rug Wood Grain Carpet Mat for Living Room Bedroom - 180x60cm",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 32.81,
+        "net_worth": 131.24,
+        "vat_rate": 10,
+        "gross_worth": 144.36
+      }
+    ],
+    "vendor": "Davila, Reed and Wright",
+    "vendor_address": "041 Faulkner Island, South Feliciaview, IA 68431",
+    "client": "Moore, Guerrero and Jacobson",
+    "client_address": "730 Henderson Ridge, Port Michelleville, VT 58312",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_069",
+    "source_file": "invoice_069.jpg",
+    "invoice_number": "91296589",
+    "issue_date": "2019-09-04",
+    "seller_tax_id": "926-90-7954",
+    "client_tax_id": "939-83-4671",
+    "seller_iban": "GB83TLEL31907721124823",
+    "net_total": 1517.95,
+    "vat_amount": 151.8,
+    "total": 1669.75,
+    "line_items": [
+      {
+        "description": "Moroccan Amazigh Handmade Carpet 14'2\" x 7'5\"",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 342.0,
+        "net_worth": 1368.0,
+        "vat_rate": 10,
+        "gross_worth": 1504.8
+      },
+      {
+        "description": "Chindi Rugs Carpet New Design Bohemian Garden Yoga Mat Indian Kilim Counterpane",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 29.99,
+        "net_worth": 149.95,
+        "vat_rate": 10,
+        "gross_worth": 164.94
+      }
+    ],
+    "vendor": "Wagner, Jensen and Key",
+    "vendor_address": "2023 Morgan Islands, Lake Jenniferland, IL 67123",
+    "client": "King Inc",
+    "client_address": "78997 Brent Court, Jonesland, MA 32167",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_070",
+    "source_file": "invoice_070.jpg",
+    "invoice_number": "78321725",
+    "issue_date": "2015-06-21",
+    "seller_tax_id": "973-90-4792",
+    "client_tax_id": "963-71-8998",
+    "seller_iban": "GB67ZJGO12410847361726",
+    "net_total": 136.54,
+    "vat_amount": 13.65,
+    "total": 150.19,
+    "line_items": [
+      {
+        "description": "Collectors Paperweights 86",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 5.74,
+        "net_worth": 5.74,
+        "vat_rate": 10,
+        "gross_worth": 6.31
+      },
+      {
+        "description": "Harry Potter and the Chamber of Secrets (Book 2) by Rowling, J. K. Paperback The",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 7.62,
+        "net_worth": 15.24,
+        "vat_rate": 10,
+        "gross_worth": 16.76
+      },
+      {
+        "description": "The Elf on the Shelf: A Christmas Tradition",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 8.09,
+        "net_worth": 16.18,
+        "vat_rate": 10,
+        "gross_worth": 17.8
+      },
+      {
+        "description": "Jesus (Hardback or Cased Book)",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 31.96,
+        "net_worth": 63.92,
+        "vat_rate": 10,
+        "gross_worth": 70.31
+      },
+      {
+        "description": "The Value Of Time",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": null,
+        "net_worth": 35.46,
+        "vat_rate": 10,
+        "gross_worth": 39.01
+      }
+    ],
+    "vendor": "Flores and Sons",
+    "vendor_address": "665 Joshua Street, Morganborough, IN 22483",
+    "client": "Ross-Fernandez",
+    "client_address": "3842 Kyle Park Suite 882, West Jennifer, MI 96108",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_071",
+    "source_file": "invoice_071.jpg",
+    "invoice_number": "93053660",
+    "issue_date": "2014-10-09",
+    "seller_tax_id": "903-91-3345",
+    "client_tax_id": "918-73-5001",
+    "seller_iban": "GB63RYEE56104620133534",
+    "net_total": 340.95,
+    "vat_amount": 34.09,
+    "total": 375.04,
+    "line_items": [
+      {
+        "description": "Nintendo Wii White Console (NTSC)",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 0.99,
+        "net_worth": 4.95,
+        "vat_rate": 10,
+        "gross_worth": 5.45
+      },
+      {
+        "description": "Nintendo Gameboy Pocket Console Clear Purple with Box MGB-001 Japan Tested 53",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 85.0,
+        "net_worth": 170.0,
+        "vat_rate": 10,
+        "gross_worth": 187.0
+      },
+      {
+        "description": "PS2 SAKURA PINK Console System Boxed SCPH-50000 Tested Japan",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 166.0,
+        "net_worth": 166.0,
+        "vat_rate": 10,
+        "gross_worth": 182.6
+      }
+    ],
+    "vendor": "James LLC",
+    "vendor_address": "56830 Kenneth Rapid Apt., South Christinahaven, AZ",
+    "client": "Barnes LLC",
+    "client_address": "078 USS Clark, 01755 FPO AA 80689",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_072",
+    "source_file": "invoice_072.jpg",
+    "invoice_number": "13865937",
+    "issue_date": "2014-10-05",
+    "seller_tax_id": "968-74-3453",
+    "client_tax_id": "980-78-0305",
+    "seller_iban": "GB47CQIL18836858037017",
+    "net_total": 326.6,
+    "vat_amount": 32.66,
+    "total": 359.26,
+    "line_items": [
+      {
+        "description": "Adult Girl Version Hermione Granger Cosplay Costume Gryffindor Kid size In Stock",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 64.16,
+        "net_worth": 320.8,
+        "vat_rate": 10,
+        "gross_worth": 352.88
+      },
+      {
+        "description": "boys shoes size 5",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 5.8,
+        "net_worth": 5.8,
+        "vat_rate": 10,
+        "gross_worth": 6.38
+      }
+    ],
+    "vendor": "White and Sons",
+    "vendor_address": "50566 Johnson Pass Apt., Gabrielside, PA 65166",
+    "client": "Butler LLC",
+    "client_address": "654 Unit 5502 Box 9807, DPO AP 91576",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_073",
+    "source_file": "invoice_073.jpg",
+    "invoice_number": "94027975",
+    "issue_date": "2014-07-22",
+    "seller_tax_id": "966-99-3696",
+    "client_tax_id": "989-85-7084",
+    "seller_iban": "GB26IDCU76104457507324",
+    "net_total": 79.96,
+    "vat_amount": 8.0,
+    "total": 87.96,
+    "line_items": [
+      {
+        "description": "Joma Boys Youth Gol-102 Soccer Cleats Shoes Size 4 White Red Futbol NEW",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 19.99,
+        "net_worth": 79.96,
+        "vat_rate": 10,
+        "gross_worth": 87.96
+      }
+    ],
+    "vendor": "Johnson, Williams and Melton",
+    "vendor_address": "860 Trevor Haven Apt. 352, Smithhaven, DE 07366",
+    "client": "Taylor-Levy",
+    "client_address": "672 Garcia Radial, Murphytown, NY 26166",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_074",
+    "source_file": "invoice_074.jpg",
+    "invoice_number": "22553110",
+    "issue_date": "2011-07-26",
+    "seller_tax_id": "998-82-2041",
+    "client_tax_id": "954-73-3822",
+    "seller_iban": "GB64LGRS58419726002675",
+    "net_total": 40573.17,
+    "vat_amount": 4057.32,
+    "total": 44630.49,
+    "line_items": [
+      {
+        "description": "Clear Acrylic Table, Breakfast Table, Tradeshow Desk",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": null,
+        "net_worth": 543.44,
+        "vat_rate": 10,
+        "gross_worth": 597.78
+      },
+      {
+        "description": "4Pcs Adjustable Stainless Steel Cabinet Legs Kitchen Feet Round Stand Holders",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 11.95,
+        "net_worth": 47.8,
+        "vat_rate": 10,
+        "gross_worth": 52.58
+      },
+      {
+        "description": "12\"x18\" White Marble Coffee Top Table Lapis Inlay Pietradura Floral Art Decor",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 396.55,
+        "net_worth": 1189.65,
+        "vat_rate": 10,
+        "gross_worth": 1308.62
+      },
+      {
+        "description": "18\" Marble White Top Chess Table Handmade Collectible Black Friday Gift Décor",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 561.0,
+        "net_worth": 1683.0,
+        "vat_rate": 10,
+        "gross_worth": 1851.3
+      },
+      {
+        "description": "6'x3' Black Marble Dining Table Pietradura Inlay Scagaliola Stone Decorate H3096",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 7847.32,
+        "net_worth": 31389.28,
+        "vat_rate": 10,
+        "gross_worth": 34528.21
+      },
+      {
+        "description": "Marquetry Art Marble Inlay Table Top Octagon Dinning Table Home Assent 48 Inches",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 2860.0,
+        "net_worth": 5720.0,
+        "vat_rate": 10,
+        "gross_worth": 6292.0
+      }
+    ],
+    "vendor": "Evans-Nelson",
+    "vendor_address": "229 Boyd Forge Suite 225, Alexanderberg, IA 85827",
+    "client": "Black LLC",
+    "client_address": "222 Cannon Station Apt. 735, Michaelside, IA 01530",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_075",
+    "source_file": "invoice_075.jpg",
+    "invoice_number": "60552183",
+    "issue_date": "2020-02-01",
+    "seller_tax_id": "988-91-0820",
+    "client_tax_id": "970-81-8907",
+    "seller_iban": "GB66WOCT02867785459105",
+    "net_total": 36340.37,
+    "vat_amount": 3634.04,
+    "total": 39974.41,
+    "line_items": [
+      {
+        "description": "Fashion Home Rectangle Area Rug Door Floor Bedroom Livingroom Carpet Mat 60*90cm",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 34.19,
+        "net_worth": 68.38,
+        "vat_rate": 10,
+        "gross_worth": 75.22
+      },
+      {
+        "description": "Soft Sheepskin Mat Faux Fur Rug Small Shaggy Non Slip Floor Carpet Yellow",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 8.4,
+        "net_worth": 42.0,
+        "vat_rate": 10,
+        "gross_worth": 46.2
+      },
+      {
+        "description": "Unicorn Series Small Large Long Floor Carpet Area Rugs Various Size Soft Rug",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 46.5,
+        "net_worth": 139.5,
+        "vat_rate": 10,
+        "gross_worth": 153.45
+      },
+      {
+        "description": "YILONG 6'x9' Handmade Silk Area Rug Chinese Art Deco Classic Indoor Carpet",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 12000.0,
+        "net_worth": 36000.0,
+        "vat_rate": 10,
+        "gross_worth": 39600.0
+      },
+      {
+        "description": "120cm*160cm Large Faux Rabbit Fur Carpet Soft Living Room Bedroom Warm Carpet",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 52.99,
+        "net_worth": 52.99,
+        "vat_rate": 10,
+        "gross_worth": 58.29
+      },
+      {
+        "description": "Geometry Hippie Non-slip Area Rugs Kitchen Rug Floor Mat LivingRoom Carpet Decor",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 13.66,
+        "net_worth": 13.66,
+        "vat_rate": 10,
+        "gross_worth": 15.03
+      },
+      {
+        "description": "Valentine's Day Roses Area Rugs Floor Mat Non-slip Romantic Bedroom Carpet Decor",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 11.92,
+        "net_worth": 23.84,
+        "vat_rate": 10,
+        "gross_worth": 26.22
+      }
+    ],
+    "vendor": "Campbell Group",
+    "vendor_address": "Unit 3682 Box 0311, DPO AP 01309",
+    "client": "Moreno-Black",
+    "client_address": "011 Dana Knoll Apt. 337, Port Andrew, WI 38525",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_076",
+    "source_file": "invoice_076.jpg",
+    "invoice_number": "37060863",
+    "issue_date": "2021-01-30",
+    "seller_tax_id": "964-80-9962",
+    "client_tax_id": "953-87-7430",
+    "seller_iban": "GB79IBVF13930075179399",
+    "net_total": 1838.93,
+    "vat_amount": 183.89,
+    "total": 2022.82,
+    "line_items": [
+      {
+        "description": "VTech Game Console Bundle- Console, Art Studio, Games, 2 Controllers- TESTED!",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 219.99,
+        "net_worth": 439.98,
+        "vat_rate": 10,
+        "gross_worth": 483.98
+      },
+      {
+        "description": "NEW Microsoft Xbox 360 Slim 4GB Black Console W/2 Games And Kinect Bundle +EXTRA",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 275.0,
+        "net_worth": 550.0,
+        "vat_rate": 10,
+        "gross_worth": 605.0
+      },
+      {
+        "description": "Retro Arcade Game Console All In One 128G Raspberry Pl 4 Model B 4GB Plug Play",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 149.99,
+        "net_worth": 149.99,
+        "vat_rate": 10,
+        "gross_worth": 164.99
+      },
+      {
+        "description": "B451 Nintendo DSi console Pink Japan NDS x",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 9.99,
+        "net_worth": 39.96,
+        "vat_rate": 10,
+        "gross_worth": 43.96
+      },
+      {
+        "description": "Nintendo Gameboy Pocket Console Clear Purple with Box MGB-001 Japan Tested 53",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 85.0,
+        "net_worth": 425.0,
+        "vat_rate": 10,
+        "gross_worth": 467.5
+      },
+      {
+        "description": "sega cdx console with original power supply (laser info-read description)",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 194.0,
+        "net_worth": 194.0,
+        "vat_rate": 10,
+        "gross_worth": 213.4
+      },
+      {
+        "description": "Te Nintendo Wii U WUP-101(02) 32GB Console - Black - US Model",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 40.0,
+        "net_worth": 40.0,
+        "vat_rate": 10,
+        "gross_worth": 44.0
+      }
+    ],
+    "vendor": "Floyd-Figueroa",
+    "vendor_address": "8060 Bass Walks, Coleshire, OK 97999",
+    "client": "Torres and Sons",
+    "client_address": "2696 Trevino Ridges, South Sara, MT 86708",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_077",
+    "source_file": "invoice_077.jpg",
+    "invoice_number": "15691351",
+    "issue_date": "2015-05-10",
+    "seller_tax_id": "927-91-9129",
+    "client_tax_id": "925-81-1312",
+    "seller_iban": "GB300FEW83840140678159",
+    "net_total": 17588.55,
+    "vat_amount": 1758.86,
+    "total": 19347.41,
+    "line_items": [
+      {
+        "description": "1 YILONG 4'x6' Golden Handmade Carpet Antique Hand Knotted Silk Rugs 086B",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 3600.0,
+        "net_worth": 3600.0,
+        "vat_rate": 10,
+        "gross_worth": 3960.0
+      },
+      {
+        "description": "Pack 3 Artificial Sheepskin Seat Pads 30cm Round Pad Floor Area Carpets",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 14.22,
+        "net_worth": 56.88,
+        "vat_rate": 10,
+        "gross_worth": 62.57
+      },
+      {
+        "description": "Handmade Thick round warm crochet Rug Carpet Mat 97% acrylic 3% me Floor Decor",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 44.99,
+        "net_worth": 134.97,
+        "vat_rate": 10,
+        "gross_worth": 148.47
+      },
+      {
+        "description": "Yilong 5.6'x8.3' Four Seasons HandKnotted Silk Area Rugs Antistatic Carpets 1813",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 2999.0,
+        "net_worth": 11996.0,
+        "vat_rate": 10,
+        "gross_worth": 13195.6
+      },
+      {
+        "description": "Muted Mauve Floral Design 4X6 Oushak Chobi Oriental Rug Wool Home Decor Carpet",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 276.36,
+        "net_worth": 1381.8,
+        "vat_rate": 10,
+        "gross_worth": 1519.98
+      },
+      {
+        "description": "World Map Round Carpets Room Printed Area Rug Blue Floor Mat Bedroom Play Mat",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 83.78,
+        "net_worth": 418.9,
+        "vat_rate": 10,
+        "gross_worth": 460.79
+      }
+    ],
+    "vendor": "Haynes-Robles",
+    "vendor_address": "8175 Davidson Fork Apt., Donnashire, CO 58539",
+    "client": "Garza LLC",
+    "client_address": "855 11263 Michele Pine, Charlesport, WI 37003",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_078",
+    "source_file": "invoice_078.jpg",
+    "invoice_number": "89959314",
+    "issue_date": "2012-09-01",
+    "seller_tax_id": "959-80-8241",
+    "client_tax_id": "989-78-0289",
+    "seller_iban": "GB580KMX16153133332824",
+    "net_total": 1581.85,
+    "vat_amount": 158.19,
+    "total": 1740.04,
+    "line_items": [
+      {
+        "description": "Vintage Set of 3 Cobalt Blue Glass Wine Glasses / Water Goblets Barware Stemware",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 24.0,
+        "net_worth": 72.0,
+        "vat_rate": 10,
+        "gross_worth": 79.2
+      },
+      {
+        "description": "Press Wine 15L Fruit Cider Apple Crusher Juice Grape Stainless Maker Grapes New",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 279.0,
+        "net_worth": 1395.0,
+        "vat_rate": 10,
+        "gross_worth": 1534.5
+      },
+      {
+        "description": "NIB Corkit Wine Cork & Bottle Display Holder Industrial Steampunk Modern Art NEW",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 14.95,
+        "net_worth": 44.85,
+        "vat_rate": 10,
+        "gross_worth": 49.33
+      },
+      {
+        "description": "CYLINDER GLASS PAROT for 100m! WHISKEY WINE BEER FORCES OF ALCOHOL HOOCH",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 35.0,
+        "net_worth": 70.0,
+        "vat_rate": 10,
+        "gross_worth": 77.0
+      }
+    ],
+    "vendor": "Robinson Group",
+    "vendor_address": "785 Bishop Views Suite 203, West Georgeside, ME 40138",
+    "client": "Wolf and Sons",
+    "client_address": "639 Michael Prairie Suite 405, Taylortown, LA 49456",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_079",
+    "source_file": "invoice_079.jpg",
+    "invoice_number": "39077025",
+    "issue_date": "2011-12-15",
+    "seller_tax_id": "991-85-2472",
+    "client_tax_id": "925-92-0610",
+    "seller_iban": "GB47SIIA32117664549867",
+    "net_total": 3546.94,
+    "vat_amount": 354.69,
+    "total": 3901.63,
+    "line_items": [
+      {
+        "description": "Nintendo Switch Animal Crossing: New Horizon Special Edition Console BRAND NEW",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 399.0,
+        "net_worth": 1197.0,
+        "vat_rate": 10,
+        "gross_worth": 1316.7
+      },
+      {
+        "description": "B408 Nintendo Gameboy Color console Ice Blue Toysrus Limited Japan GBC REAR x",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 74.99,
+        "net_worth": 149.98,
+        "vat_rate": 10,
+        "gross_worth": 164.98
+      },
+      {
+        "description": "Nintendo 64 N64 Console Complete in Box Mint Beautiful! From Japan!",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 269.99,
+        "net_worth": 1079.96,
+        "vat_rate": 10,
+        "gross_worth": 1187.96
+      },
+      {
+        "description": "PS5- PlayStation 5 Console Disc Version **Confirmed PREORDER**",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 820.0,
+        "net_worth": 820.0,
+        "vat_rate": 10,
+        "gross_worth": 902.0
+      },
+      {
+        "description": "SONY Playstation2 Console SCPH-39000 \" Aqua Color \" / TESTED 11179",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 60.0,
+        "net_worth": 300.0,
+        "vat_rate": 10,
+        "gross_worth": 330.0
+      }
+    ],
+    "vendor": "Daniel-Benson",
+    "vendor_address": "197 Willis Centers, Port Timothy, MD 18119",
+    "client": "Mcdonald, Jordan and Malone",
+    "client_address": "1763 Lee Square, West Stacymouth, CT 72038",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_080",
+    "source_file": "invoice_080.jpg",
+    "invoice_number": "51467723",
+    "issue_date": "2019-04-21",
+    "seller_tax_id": "964-92-2746",
+    "client_tax_id": "939-82-6262",
+    "seller_iban": "GB98EUIF69254716304143",
+    "net_total": 96817.2,
+    "vat_amount": 9681.72,
+    "total": 106498.92,
+    "line_items": [
+      {
+        "description": "25\"x25\" Marble Black Top custom Table Carnelian Marquetry Art Halloween Gift",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 2789.0,
+        "net_worth": 13945.0,
+        "vat_rate": 10,
+        "gross_worth": 15339.5
+      },
+      {
+        "description": "7'x4' Marble Side Dining Outdoor Table Top Lapis Pietra Dura Inlay Hallway E960",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 14721.08,
+        "net_worth": 14721.08,
+        "vat_rate": 10,
+        "gross_worth": 16193.19
+      },
+      {
+        "description": "4'x2' Marble Black Center Top Table Mosaic Gemstone Patio Art Black Friday Gift",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 3288.0,
+        "net_worth": 9864.0,
+        "vat_rate": 10,
+        "gross_worth": 10850.4
+      },
+      {
+        "description": "6'x3' White Marble Living Room Dining Table Top Marquetry Inlay Furniture H4743A",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 5590.21,
+        "net_worth": 22360.84,
+        "vat_rate": 10,
+        "gross_worth": 24596.92
+      },
+      {
+        "description": "6'x3' Black Marble Inlaid Dining Center Table Top Peacock Inlay Patio Decor E966",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 7525.06,
+        "net_worth": 30100.24,
+        "vat_rate": 10,
+        "gross_worth": 33110.26
+      },
+      {
+        "description": "12\" Marble Side Coffee Table Top Malachite Mosaic Floral Inlay Garden Decor W168",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 250.04,
+        "net_worth": 250.04,
+        "vat_rate": 10,
+        "gross_worth": 275.04
+      },
+      {
+        "description": "24\"x24\" White Marble Top Counter Table 18\" Tall Multi Color Stone Elephant Art",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 2788.0,
+        "net_worth": 5576.0,
+        "vat_rate": 10,
+        "gross_worth": 6133.6
+      }
+    ],
+    "vendor": "Johnson-Brooks",
+    "vendor_address": "3584 Kristina Glens, New Cory, IN 89490",
+    "client": "Proctor, Morgan and Williams",
+    "client_address": "9074 Edward Burg Suite 328, Nicolasport, OH 05143",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_081",
+    "source_file": "invoice_081.jpg",
+    "invoice_number": "85432283",
+    "issue_date": "2014-12-13",
+    "seller_tax_id": "950-92-7100",
+    "client_tax_id": "993-99-7022",
+    "seller_iban": "GB25XTZN61207419513391",
+    "net_total": 113.91,
+    "vat_amount": 11.39,
+    "total": 125.3,
+    "line_items": [
+      {
+        "description": "Winnie the Pooh by A. A. Milne Illustrated by Shepard Collector's New Hardcover",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 19.73,
+        "net_worth": 98.65,
+        "vat_rate": 10,
+        "gross_worth": 108.52
+      },
+      {
+        "description": "Endurance : Shackleton's Incredible Voyage by Alfred Lansing",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 4.09,
+        "net_worth": 12.27,
+        "vat_rate": 10,
+        "gross_worth": 13.5
+      },
+      {
+        "description": "Christmas Cupcake Murder: A Festive & Delicious Ch... by Joanne Fluke (P.D.F)",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 2.99,
+        "net_worth": 2.99,
+        "vat_rate": 10,
+        "gross_worth": 3.29
+      }
+    ],
+    "vendor": "Stanton-Williams",
+    "vendor_address": "4331 Johnson Plains Apt., West Williamville, NC 13866",
+    "client": "Thompson-Perry",
+    "client_address": "242 6801 Wiggins Prairie Suite 455, Lewistown, VA 46911",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_082",
+    "source_file": "invoice_082.jpg",
+    "invoice_number": "51109338",
+    "issue_date": "2013-04-13",
+    "seller_tax_id": "945-82-2137",
+    "client_tax_id": "942-80-0517",
+    "seller_iban": "GB75MCRL06841367619257",
+    "net_total": 5640.17,
+    "vat_amount": 564.02,
+    "total": 6204.19,
+    "line_items": [
+      {
+        "description": "1 CLEARANCE! Fast Dell Desktop Computer PC DUAL CORE WINDOWS 10 4/8/16GB RAM",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 209.0,
+        "net_worth": 627.0,
+        "vat_rate": 10,
+        "gross_worth": 689.7
+      },
+      {
+        "description": "HP T520 Thin Client Computer AMD GX-212JC 1.2GHz 4GB RAM TESTED !!READ BELOW!!",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 37.75,
+        "net_worth": 188.75,
+        "vat_rate": 10,
+        "gross_worth": 207.63
+      },
+      {
+        "description": "gaming pc desktop computer",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 400.0,
+        "net_worth": 400.0,
+        "vat_rate": 10,
+        "gross_worth": 440.0
+      },
+      {
+        "description": "12-Core Gaming Computer Desktop PC Tower Affordable GAMING PC 8GB AMD Vega RGB",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 464.89,
+        "net_worth": 1394.67,
+        "vat_rate": 10,
+        "gross_worth": 1534.14
+      },
+      {
+        "description": "oS Custom Build Dell Optiplex 9020 MT i5-4570 3.20GHz Desktop Computer PC",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 221.99,
+        "net_worth": 1109.95,
+        "vat_rate": 10,
+        "gross_worth": 1220.95
+      },
+      {
+        "description": "Dell Optiplex 990 MT Computer PC Quad Core i7 3.4GHz 16GB 2TB HD Windows 10 Pro",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 269.95,
+        "net_worth": 1079.8,
+        "vat_rate": 10,
+        "gross_worth": 1187.78
+      },
+      {
+        "description": "Ee Dell Core 2 Duo Desktop Computer | Windows XP Pro | 4GB | 500GB",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 168.0,
+        "net_worth": 840.0,
+        "vat_rate": 10,
+        "gross_worth": 924.0
+      }
+    ],
+    "vendor": "Andrews, Kirby and Valdez",
+    "vendor_address": "58861 Gonzalez Prairie, Lake Daniellefurt, IN 57228",
+    "client": "Becker Ltd",
+    "client_address": "8012 Stewart Summit Apt. 455, North Douglas, AZ 95355",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_083",
+    "source_file": "invoice_083.jpg",
+    "invoice_number": "87301946",
+    "issue_date": "2012-02-23",
+    "seller_tax_id": "927-70-5432",
+    "client_tax_id": "912-73-8252",
+    "seller_iban": "GB71UDCI65864301070036",
+    "net_total": 8264.73,
+    "vat_amount": 826.47,
+    "total": 9091.2,
+    "line_items": [
+      {
+        "description": "Semi Antique Classic Ivory 9'5X12'6 Handmade Living Room Oriental Rug Carpet",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 843.65,
+        "net_worth": 843.65,
+        "vat_rate": 10,
+        "gross_worth": 928.02
+      },
+      {
+        "description": "Happy Christmas Home Decoration Rug Mat Carpet Bedroom Rugs Bedside Area Rug New",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 60.32,
+        "net_worth": 241.28,
+        "vat_rate": 10,
+        "gross_worth": 265.41
+      },
+      {
+        "description": "125*150cm/49*59inch Cat Nap Blanket Tapestry Carpet Country Mat Home Decoration",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 39.48,
+        "net_worth": 197.4,
+        "vat_rate": 10,
+        "gross_worth": 217.14
+      },
+      {
+        "description": "Victorian European Country Traditional Floral Floor Mat Area Rug Carpet Beige U",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 178.0,
+        "net_worth": 712.0,
+        "vat_rate": 10,
+        "gross_worth": 783.2
+      },
+      {
+        "description": "Yilong 5.6'x8.3' Four Seasons HandKnotted Silk Area Rugs Antistatic Carpets 1813",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 2999.0,
+        "net_worth": 5998.0,
+        "vat_rate": 10,
+        "gross_worth": 6597.8
+      },
+      {
+        "description": "Egg Bathroom Rug Carpet Area Rugs Rug Floor Mats Nordic Chic Room Decor",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 68.1,
+        "net_worth": 272.4,
+        "vat_rate": 10,
+        "gross_worth": 299.64
+      }
+    ],
+    "vendor": "Baker, Meyers and Diaz",
+    "vendor_address": "31210 Johnathan Square, Scottport, AL 99404",
+    "client": "Chavez Ltd",
+    "client_address": "Unit 6358 Box 7854, DPO AP 22425",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_084",
+    "source_file": "invoice_084.jpg",
+    "invoice_number": "29534383",
+    "issue_date": "2017-05-30",
+    "seller_tax_id": "974-75-0354",
+    "client_tax_id": "943-83-6136",
+    "net_total": 329.34,
+    "vat_amount": 32.93,
+    "total": 362.27,
+    "line_items": [
+      {
+        "description": "Lilly Pulitzer XS Spike the Punch Cassie Cotton Dress with Quarter Sleeves",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 44.89,
+        "net_worth": 44.89,
+        "vat_rate": 10,
+        "gross_worth": 49.38
+      },
+      {
+        "description": "Lilly Pulitzer 8 Sunkissed with Glow Janice Shift Dress",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 56.89,
+        "net_worth": 284.45,
+        "vat_rate": 10,
+        "gross_worth": 312.9
+      }
+    ],
+    "vendor": "Cook, Bartlett and Giles",
+    "vendor_address": "2754 Michelle Run, New Nicholaston, AR 10614",
+    "client": "Smith, Herrera and Graves",
+    "client_address": "2921 Reyes Vista, Garrettland, ND 23081",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_085",
+    "source_file": "invoice_085.jpg",
+    "invoice_number": "34476404",
+    "issue_date": "2018-07-24",
+    "seller_tax_id": "975-86-1582",
+    "client_tax_id": "902-92-1120",
+    "seller_iban": "GB14UTZB20101973421914",
+    "net_total": 31350.98,
+    "vat_amount": 3135.1,
+    "total": 34486.08,
+    "line_items": [
+      {
+        "description": "Pack 3 Artificial Sheepskin Seat Pads 30cm Round Pad Floor Area Carpets",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 14.22,
+        "net_worth": 14.22,
+        "vat_rate": 10,
+        "gross_worth": 15.64
+      },
+      {
+        "description": "Soft Sheepskin Mat Faux Fur Rug Small Shaggy Non Slip Floor Carpet Yellow",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 8.4,
+        "net_worth": 16.8,
+        "vat_rate": 10,
+        "gross_worth": 18.48
+      },
+      {
+        "description": "Chindi Rugs Carpet New Design Bohemian Garden Yoga Mat Indian Kilim Coverlet",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 29.99,
+        "net_worth": 119.96,
+        "vat_rate": 10,
+        "gross_worth": 131.96
+      },
+      {
+        "description": "YILONG 9'x12' Oversize Handmade Silk Carpet Antistatic Luxurious Area Rug TJ107A",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 7800.0,
+        "net_worth": 31200.0,
+        "vat_rate": 10,
+        "gross_worth": 34320.0
+      }
+    ],
+    "vendor": "Carrillo, Lara and Hooper",
+    "vendor_address": "USNV Jones, FPO AE 13513",
+    "client": "Ellis and Sons",
+    "client_address": "85942 Tucker Plains Apt. 982, Hernandezchester, SC 88596",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_086",
+    "source_file": "invoice_086.jpg",
+    "invoice_number": "41287213",
+    "issue_date": "2019-12-05",
+    "seller_tax_id": "972-70-6667",
+    "client_tax_id": "958-92-0941",
+    "seller_iban": "GB59NUQS46594706243199",
+    "net_total": 455.34,
+    "vat_amount": 45.53,
+    "total": 500.87,
+    "line_items": [
+      {
+        "description": "Vintage Wine Basket Holder - 3 Bottles",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 32.99,
+        "net_worth": 98.97,
+        "vat_rate": 10,
+        "gross_worth": 108.87
+      },
+      {
+        "description": "23 Wine Bottle Holder",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 10.75,
+        "net_worth": 21.5,
+        "vat_rate": 10,
+        "gross_worth": 23.65
+      },
+      {
+        "description": "Vintage wine 2 bottles holder Iron & rattan rack",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 55.0,
+        "net_worth": 110.0,
+        "vat_rate": 10,
+        "gross_worth": 121.0
+      },
+      {
+        "description": "Leed's Wine Companion Bottle Corkscrew Opener Gift Box Set with Foil Cutter",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 7.5,
+        "net_worth": 15.0,
+        "vat_rate": 10,
+        "gross_worth": 16.5
+      },
+      {
+        "description": "Se Chef Wine Bottle Holder",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 65.95,
+        "net_worth": 131.9,
+        "vat_rate": 10,
+        "gross_worth": 145.09
+      },
+      {
+        "description": "New Fully Automatic Red Wine Bottle Opener Electric Red Wine Opener Corkscrew",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 25.99,
+        "net_worth": 77.97,
+        "vat_rate": 10,
+        "gross_worth": 85.77
+      }
+    ],
+    "vendor": "Elliott, Jordan and Watson",
+    "vendor_address": "89940 John Forges, East Jacobton, MT 74972",
+    "client": "Sanders Group",
+    "client_address": "USNV Patterson, FPO AP 78581",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_087",
+    "source_file": "invoice_087.jpg",
+    "invoice_number": "89528165",
+    "issue_date": "2019-12-30",
+    "seller_tax_id": "972-99-9622",
+    "client_tax_id": "989-72-7105",
+    "seller_iban": "GB85CYU074289270955300",
+    "net_total": 33.0,
+    "vat_amount": 3.3,
+    "total": 36.3,
+    "line_items": [
+      {
+        "description": "Cork Wine Bottle Stoppers With Candle Wicks Set 4",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 8.25,
+        "net_worth": 33.0,
+        "vat_rate": 10,
+        "gross_worth": 36.3
+      }
+    ],
+    "vendor": "Mendoza and Sons",
+    "vendor_address": "32121 Brian Point Suite, New Josephton, CA 91943",
+    "client": "Fuller, Martin and Hays",
+    "client_address": "140 PSC 4972, Box 5640, APO AA 78470",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_088",
+    "source_file": "invoice_088.jpg",
+    "invoice_number": "89499883",
+    "issue_date": "2013-11-23",
+    "seller_tax_id": "920-71-6603",
+    "client_tax_id": "975-99-1790",
+    "seller_iban": "GB48KPDM89266099797577",
+    "net_total": 208.11,
+    "vat_amount": 20.81,
+    "total": 228.92,
+    "line_items": [
+      {
+        "description": "The Blooding by Joseph Wambaugh",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 4.49,
+        "net_worth": 13.47,
+        "vat_rate": 10,
+        "gross_worth": 14.82
+      },
+      {
+        "description": "Beloved by Toni Morrison",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 4.49,
+        "net_worth": 22.45,
+        "vat_rate": 10,
+        "gross_worth": 24.7
+      },
+      {
+        "description": "The Trapper's Bible: The Most Complete Guide on Trapping and Hunting Tips Ever (",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 13.49,
+        "net_worth": 13.49,
+        "vat_rate": 10,
+        "gross_worth": 14.84
+      },
+      {
+        "description": "The Nature Notes of an Edwardian Lady (Country Dia... by Holden, Edith Paperback",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 26.67,
+        "net_worth": 133.35,
+        "vat_rate": 10,
+        "gross_worth": 146.69
+      },
+      {
+        "description": "Steam Yacht Varuna, Brand New, Free shipping in the US",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 8.45,
+        "net_worth": 25.35,
+        "vat_rate": 10,
+        "gross_worth": 27.89
+      }
+    ],
+    "vendor": "Richardson Group",
+    "vendor_address": "PSC 1762, Box 0454, APO AP 09663",
+    "client": "Smith-Glover",
+    "client_address": "2062 Black Stream, Lake Stevenborough, DC 62928",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_089",
+    "source_file": "invoice_089.jpg",
+    "invoice_number": "37481348",
+    "issue_date": "2014-09-13",
+    "seller_tax_id": "995-71-9845",
+    "client_tax_id": "941-70-3813",
+    "seller_iban": "GB58ANEJ71053300912958",
+    "net_total": 12754.87,
+    "vat_amount": 1275.49,
+    "total": 14030.36,
+    "line_items": [
+      {
+        "description": "Chindi Area Rugs Carpet New Design Bohemian Hippi Garden Yoga Mat Indian Kilim",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 29.99,
+        "net_worth": 149.95,
+        "vat_rate": 10,
+        "gross_worth": 164.94
+      },
+      {
+        "description": "YILONG 6'x9' Handmade Silk Area Rug Chinese Art Deco Classic Indoor Carpet",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 12000.0,
+        "net_worth": 12000.0,
+        "vat_rate": 10,
+        "gross_worth": 13200.0
+      },
+      {
+        "description": "Pond Scenery Fish Area Rugs Kitchen Rug Bedroom Floor Mat Non-slip Carpet Decor",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": null,
+        "net_worth": 54.92,
+        "vat_rate": 10,
+        "gross_worth": 60.41
+      },
+      {
+        "description": "Handmade Turkish Anatolian Vintage Rug Wool Woven Tribal Kilim Carpet 2x4 ft",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 275.0,
+        "net_worth": 550.0,
+        "vat_rate": 10,
+        "gross_worth": 605.0
+      }
+    ],
+    "vendor": "Barr, Bennett and Williams",
+    "vendor_address": "091 Jeffrey Mews Suite 976, Lake Markshire, WV 70745",
+    "client": "Johnson, Price and Lane",
+    "client_address": "USNV Tran, FPO AA 28666",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_090",
+    "source_file": "invoice_090.jpg",
+    "invoice_number": "48223084",
+    "issue_date": "2018-12-05",
+    "seller_tax_id": "960-76-8418",
+    "client_tax_id": "983-91-8412",
+    "seller_iban": "GB72JCTX43802931858904",
+    "net_total": 304.7,
+    "vat_amount": 30.47,
+    "total": 335.17,
+    "line_items": [
+      {
+        "description": "LAUREN RALPH LAUREN Womens Landette V-Neck A-Line Dress Size 6 NWT $200",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 45.99,
+        "net_worth": 229.95,
+        "vat_rate": 10,
+        "gross_worth": 252.95
+      },
+      {
+        "description": "Xhilaration Womens L Burgandy Boho Embroidered Festival Mini Dress NEW",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 14.95,
+        "net_worth": 74.75,
+        "vat_rate": 10,
+        "gross_worth": 82.23
+      }
+    ],
+    "vendor": "Rodriguez-Conley",
+    "vendor_address": "778 Smith Port, Stephensmouth, HI 54963",
+    "client": "Gregory Inc",
+    "client_address": "670 Kristen Hill, Gillespieside, MN 95724",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_091",
+    "source_file": "invoice_091.jpg",
+    "invoice_number": "86792000",
+    "issue_date": "2020-04-11",
+    "seller_tax_id": "917-80-7963",
+    "client_tax_id": "958-74-4412",
+    "seller_iban": "GB46SUWL10604451928084",
+    "net_total": 451.3,
+    "vat_amount": 45.13,
+    "total": 496.43,
+    "line_items": [
+      {
+        "description": "Art History Portables Book 6 by Michael W. Cothren and Marilyn Stokstad 5th edtn",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 26.0,
+        "net_worth": 78.0,
+        "vat_rate": 10,
+        "gross_worth": 85.8
+      },
+      {
+        "description": "Most famous bracelet in the world",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 20.0,
+        "net_worth": 100.0,
+        "vat_rate": 10,
+        "gross_worth": 110.0
+      },
+      {
+        "description": "Q&A a Day: 5-Year Journal",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 4.49,
+        "net_worth": 13.47,
+        "vat_rate": 10,
+        "gross_worth": 14.82
+      },
+      {
+        "description": "Rebecca and Ana (American Girl (Quality))",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 4.49,
+        "net_worth": 13.47,
+        "vat_rate": 10,
+        "gross_worth": 14.82
+      },
+      {
+        "description": "Se Care & Repair of Furniture",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 4.25,
+        "net_worth": null,
+        "vat_rate": 10,
+        "gross_worth": null
+      },
+      {
+        "description": "Earl Scruggs and the 5-String Banjo: Revised and Enhanced Edition (Paperback or",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 22.68,
+        "net_worth": 45.36,
+        "vat_rate": 10,
+        "gross_worth": 49.9
+      },
+      {
+        "description": "Beverley Nichols : A Life by Bryan Connon 2005 Hardcover New",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 35.95,
+        "net_worth": 179.75,
+        "vat_rate": 10,
+        "gross_worth": 197.73
+      }
+    ],
+    "vendor": "Chandler-Figueroa",
+    "vendor_address": "9359 Tina Fords, Meganshire, FL 51139",
+    "client": "Blackburn-Stephenson",
+    "client_address": "USCGC Morrison, FPO AA 93671",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": false,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_092",
+    "source_file": "invoice_092.jpg",
+    "invoice_number": "47602389",
+    "issue_date": "2015-03-22",
+    "seller_tax_id": "960-84-9145",
+    "client_tax_id": "905-96-0130",
+    "seller_iban": "GB59GUGQ50026153371793",
+    "net_total": 119395.02,
+    "vat_amount": 11939.5,
+    "total": 131334.52,
+    "line_items": [
+      {
+        "description": "6'x3' White Marble Dining Center Table Top Bird Inlay Arts Hallway Decor E360",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 5594.89,
+        "net_worth": 16784.67,
+        "vat_rate": 10,
+        "gross_worth": 18463.14
+      },
+      {
+        "description": "Cottage Crafts Marble Dinning Table Top Round Conference Table Size 60 Inches",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 5596.0,
+        "net_worth": 27980.0,
+        "vat_rate": 10,
+        "gross_worth": 30778.0
+      },
+      {
+        "description": "Moves Furniture Tool Transport Shifter Moving Wheel Slider Remover Roller Heavy",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 7.6,
+        "net_worth": 22.8,
+        "vat_rate": 10,
+        "gross_worth": 25.08
+      },
+      {
+        "description": "45\"x45\" Marble Black Coffee Top Table Mosai Inlaid Italian Art Halloween Gift",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 7388.0,
+        "net_worth": 36940.0,
+        "vat_rate": 10,
+        "gross_worth": 40634.0
+      },
+      {
+        "description": "Carnelian Stone Floral Pattern Dinette Table Top Marble Coffee Table 30 Inches",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 993.75,
+        "net_worth": 1987.5,
+        "vat_rate": 10,
+        "gross_worth": 2186.25
+      },
+      {
+        "description": "6'x3' Marble Living Room Table Top Unique Collectible Inlay Design Decor H4990A",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 5992.01,
+        "net_worth": 29960.05,
+        "vat_rate": 10,
+        "gross_worth": 32956.06
+      },
+      {
+        "description": "Ee Marquetry Art Marble Inlay Table Top Octagon Dinning Table Home Assent 48 Inches",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 2860.0,
+        "net_worth": 5720.0,
+        "vat_rate": 10,
+        "gross_worth": 6292.0
+      }
+    ],
+    "vendor": "Adkins PLC",
+    "vendor_address": "80695 Johnson Centers Suite, West Jasmineburgh, SD 27364",
+    "client": "Roberts Inc",
+    "client_address": "505 7070 Wall Highway, North Cassidychester, CT 15244",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_093",
+    "source_file": "invoice_093.jpg",
+    "invoice_number": "98497640",
+    "issue_date": "2019-06-22",
+    "seller_tax_id": "996-82-5821",
+    "client_tax_id": "943-98-2108",
+    "seller_iban": "GB26SOCQ30024658377186",
+    "net_total": 24237.15,
+    "vat_amount": 2423.72,
+    "total": 26660.87,
+    "line_items": [
+      {
+        "description": "Semi Antique Classic Ivory 9'5X12'6 Handmade Living Room Oriental Rug Carpet",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 843.65,
+        "net_worth": 4218.25,
+        "vat_rate": 10,
+        "gross_worth": 4640.08
+      },
+      {
+        "description": "World Map Round Carpets Room Printed Area Rug Blue Floor Mat Bedroom Play Mat",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 83.78,
+        "net_worth": 418.9,
+        "vat_rate": 10,
+        "gross_worth": 460.79
+      },
+      {
+        "description": "Yilong 2.5'x4' Hand Knotted Silk Garden Scene Rug Indoor Oriental Carpet 352B",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 2000.0,
+        "net_worth": 4000.0,
+        "vat_rate": 10,
+        "gross_worth": 4400.0
+      },
+      {
+        "description": "YILONG 9'x12' Handknotted Silk Valuable Rug Furniture Indoor Carpet Q01A",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 7800.0,
+        "net_worth": 15600.0,
+        "vat_rate": 10,
+        "gross_worth": 17160.0
+      }
+    ],
+    "vendor": "Martinez, Moore and Lee",
+    "vendor_address": "9555 Erica Cliffs Suite 244, South Michael, UT 39607",
+    "client": "Carter, Welch and Ryan",
+    "client_address": "2387 Rhodes Crest Suite 314, Wangport, KY 53417",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_094",
+    "source_file": "invoice_094.jpg",
+    "invoice_number": "34069390",
+    "issue_date": "2016-05-09",
+    "seller_tax_id": "909-77-8706",
+    "client_tax_id": "949-73-3279",
+    "seller_iban": "GB49JHMV37488350534063",
+    "net_total": 3884.47,
+    "vat_amount": 388.45,
+    "total": 4272.92,
+    "line_items": [
+      {
+        "description": "Dell Optiplex 7040 SFF PC Computer Intel Core i5-6500 3.2GHz 4GB RAM 500GB HDD",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 99.99,
+        "net_worth": 99.99,
+        "vat_rate": 10,
+        "gross_worth": 109.99
+      },
+      {
+        "description": "HP ProDesk 7th Gen. | 16GB | 2TB | SSD Windows 10 Pro Desktop Computer PC WiFi",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 279.0,
+        "net_worth": 1395.0,
+        "vat_rate": 10,
+        "gross_worth": 1534.5
+      },
+      {
+        "description": "Dell Desktop Computer PC Intel Windows 10 Pro WIFI DVD Dual LCD Monitor 17\"/19\"",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 92.95,
+        "net_worth": 464.75,
+        "vat_rate": 10,
+        "gross_worth": null
+      },
+      {
+        "description": "Dell Desktop Computer PC Core i5 8GB 500GB HD DVD Wifi 19\" LCD Windows 10 Pro",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 144.95,
+        "net_worth": 579.8,
+        "vat_rate": 10,
+        "gross_worth": 637.78
+      },
+      {
+        "description": "oS HP Elite 8300 Business USFF Desktop Computer i3 4GB 250GB Windows 10",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 84.99,
+        "net_worth": 169.98,
+        "vat_rate": 10,
+        "gross_worth": 186.98
+      },
+      {
+        "description": "HP XW9400 AMD Dual Core 2216 2.6GHz /8GB/250GB/ PC Computer / Desktop",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 225.0,
+        "net_worth": 450.0,
+        "vat_rate": 10,
+        "gross_worth": 495.0
+      },
+      {
+        "description": "Ee Dell Desktop Computer PC Optiplex 790 Quad Core i5 8GB 480GB SSD Windows 10 Wifi",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 144.99,
+        "net_worth": 724.95,
+        "vat_rate": 10,
+        "gross_worth": 797.45
+      }
+    ],
+    "vendor": "Benton PLC",
+    "vendor_address": "8518 Tanner Islands Apt., Lake Brianaport, LA 06730",
+    "client": "Fuller, Thomas and Green",
+    "client_address": "622 137 Ruiz Corners, East Jonathan, MI 90913",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_095",
+    "source_file": "invoice_095.jpg",
+    "invoice_number": "77006579",
+    "issue_date": "2019-11-12",
+    "seller_tax_id": "928-92-2371",
+    "client_tax_id": "935-99-6545",
+    "seller_iban": "GB38LDMS35426816092509",
+    "net_total": 265.82,
+    "vat_amount": 26.58,
+    "total": 292.4,
+    "line_items": [
+      {
+        "description": "Divided Black Asymmetrical Dress -size 8 - NWT",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 7.99,
+        "net_worth": 31.96,
+        "vat_rate": 10,
+        "gross_worth": 35.16
+      },
+      {
+        "description": "Vintage 90s Sostanza Plus Size Dress 22W Floral Cottagecore",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 49.96,
+        "net_worth": 99.92,
+        "vat_rate": 10,
+        "gross_worth": 109.91
+      },
+      {
+        "description": "Be LuLaRoe Nicole Dress Size Large 26",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 1.99,
+        "net_worth": 5.97,
+        "vat_rate": 10,
+        "gross_worth": 6.57
+      },
+      {
+        "description": "Pre-Owned Women's Nah Nah Dress Size 8 Black Sheer Formal Sexy",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 12.99,
+        "net_worth": 25.98,
+        "vat_rate": 10,
+        "gross_worth": 28.58
+      },
+      {
+        "description": "GUESS dress size 2",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 20.0,
+        "net_worth": 100.0,
+        "vat_rate": 10,
+        "gross_worth": 110.0
+      },
+      {
+        "description": "LuLaRoe Nicole Dress Size Medium 12",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 1.99,
+        "net_worth": 1.99,
+        "vat_rate": 10,
+        "gross_worth": 2.19
+      }
+    ],
+    "vendor": "Wilson Inc",
+    "vendor_address": "410 Jesus Street, Christopherville, SD 23249",
+    "client": "Hunter-Miranda",
+    "client_address": "Unit 2895 Box 4028, DPO AP 06411",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_096",
+    "source_file": "invoice_096.jpg",
+    "invoice_number": "45072501",
+    "issue_date": "2017-04-29",
+    "seller_tax_id": "993-70-9247",
+    "client_tax_id": "994-98-7413",
+    "seller_iban": "GB65BSDX18427409737993",
+    "net_total": 145.22,
+    "vat_amount": 14.52,
+    "total": 159.74,
+    "line_items": [
+      {
+        "description": "All American History Vol 1 Student Reader",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 9.99,
+        "net_worth": 19.98,
+        "vat_rate": 10,
+        "gross_worth": 21.98
+      },
+      {
+        "description": "The Theory of Social Revolutions by Brooks Adams (English) Paperback Book Free S",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 16.99,
+        "net_worth": 50.97,
+        "vat_rate": 10,
+        "gross_worth": 56.07
+      },
+      {
+        "description": "Sonic Wind The Story of John Paul Stapp and How a Renegade Doctor Be",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 4.49,
+        "net_worth": 22.45,
+        "vat_rate": 10,
+        "gross_worth": 24.7
+      },
+      {
+        "description": "The Epic of Gilgamesh",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 4.49,
+        "net_worth": 8.98,
+        "vat_rate": 10,
+        "gross_worth": 9.88
+      },
+      {
+        "description": "How to Win Friends & Influence People",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 6.62,
+        "net_worth": 26.48,
+        "vat_rate": 10,
+        "gross_worth": 29.13
+      },
+      {
+        "description": "The Complete Life's Little Instruction Book by Brown, H. Jackson, Jr.",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 4.09,
+        "net_worth": 16.36,
+        "vat_rate": 10,
+        "gross_worth": 18.0
+      }
+    ],
+    "vendor": "Spears, Valdez and Perez",
+    "vendor_address": "8283 Breanna Ford Apt., Herreraside, MI 03897",
+    "client": "Sanford-Huffman",
+    "client_address": "551 5211 Michael Locks, Rogershaven, IA 51534",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_097",
+    "source_file": "invoice_097.jpg",
+    "invoice_number": "67182330",
+    "issue_date": "2014-06-05",
+    "seller_tax_id": "954-99-7182",
+    "client_tax_id": "955-98-4068",
+    "seller_iban": "GB28JALD66709047561002",
+    "net_total": 368.79,
+    "vat_amount": 36.88,
+    "total": 405.67,
+    "line_items": [
+      {
+        "description": "PAS DE CALAIS DRESS WOMENS SIZE 36",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 9.95,
+        "net_worth": 29.85,
+        "vat_rate": 10,
+        "gross_worth": 32.83
+      },
+      {
+        "description": "Kate Spade NY Sleeveless Ponte Fit & Flare Solid Black Dress Size 6",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 49.99,
+        "net_worth": 249.95,
+        "vat_rate": 10,
+        "gross_worth": 274.95
+      },
+      {
+        "description": "Sexy Lingerie Lace Dress Babydoll Women's Underwear Nightwear Sleepwear G-string",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 5.19,
+        "net_worth": 5.19,
+        "vat_rate": 10,
+        "gross_worth": null
+      },
+      {
+        "description": "Xhilaration Womens L Burgandy Boho Embroidered Festival Mini Dress NEW",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 14.95,
+        "net_worth": 59.8,
+        "vat_rate": 10,
+        "gross_worth": 65.78
+      },
+      {
+        "description": "Old Navy Womens Sleeveless Rayon Dress Hawaiian Floral Print Size XS",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 12.0,
+        "net_worth": 24.0,
+        "vat_rate": 10,
+        "gross_worth": 26.4
+      }
+    ],
+    "vendor": "Eaton, Thomas and Harrington",
+    "vendor_address": "Unit 6671 Box 0945, DPO AE 59527",
+    "client": "Wright-Johnson",
+    "client_address": "170 Nguyen Burg, South Raymondberg, VT 69508",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_098",
+    "source_file": "invoice_098.jpg",
+    "invoice_number": "40703934",
+    "issue_date": "2016-03-10",
+    "seller_tax_id": "980-91-2489",
+    "client_tax_id": "995-90-7291",
+    "seller_iban": "GB76QYI056599829861096",
+    "net_total": 217.48,
+    "vat_amount": 21.75,
+    "total": 239.23,
+    "line_items": [
+      {
+        "description": "Victorian European Country Traditional Floral Floor Mat Area Rug Carpet Beige U",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 178.0,
+        "net_worth": 178.0,
+        "vat_rate": 10,
+        "gross_worth": 195.8
+      },
+      {
+        "description": "Round Rug Carpet For Living Room Decor Faux Fur Rugs Kids Room Long Plush Rugs",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 9.87,
+        "net_worth": 39.48,
+        "vat_rate": 10,
+        "gross_worth": 43.43
+      }
+    ],
+    "vendor": "Morales LLC",
+    "vendor_address": "0655 Miles Radial, Darlenetown, IL 99206",
+    "client": "Moore-Miller",
+    "client_address": "617 Davis Land Apt. 270, Hammondberg, AR 43526",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_099",
+    "source_file": "invoice_099.jpg",
+    "invoice_number": "24344887",
+    "issue_date": "2020-02-20",
+    "seller_tax_id": "909-87-7832",
+    "client_tax_id": "951-75-2882",
+    "seller_iban": "GB54XIPK87973282182425",
+    "net_total": 54.99,
+    "vat_amount": 5.5,
+    "total": 60.49,
+    "line_items": [
+      {
+        "description": "Endurance : Shackleton's Incredible Voyage by Alfred Lansing",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 4.09,
+        "net_worth": 16.36,
+        "vat_rate": 10,
+        "gross_worth": 18.0
+      },
+      {
+        "description": "The Wim Hof Method Activate Your Potential, Transcend Your LimitsQOg0",
+        "quantity": 1.0,
+        "unit": "each",
+        "net_price": 4.22,
+        "net_worth": 4.22,
+        "vat_rate": 10,
+        "gross_worth": 4.64
+      },
+      {
+        "description": "BOO28NAO6EC Shoeless Joe",
+        "quantity": 4.0,
+        "unit": "each",
+        "net_price": 3.49,
+        "net_worth": 13.96,
+        "vat_rate": 10,
+        "gross_worth": 15.36
+      },
+      {
+        "description": "A History of Christianity Vol. 1 : Beginnings to 1500 by Kenneth S. Latourette",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 4.09,
+        "net_worth": 20.45,
+        "vat_rate": 10,
+        "gross_worth": 22.49
+      }
+    ],
+    "vendor": "Cook Group",
+    "vendor_address": "2562 Christie Freeway, New Kimberly, WV 35092",
+    "client": "Mercado-Nelson",
+    "client_address": "53379 Kenneth Prairie, Andreside, AL 50687",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  },
+  {
+    "document_id": "invoice_100",
+    "source_file": "invoice_100.jpg",
+    "invoice_number": "80930562",
+    "issue_date": "2012-08-14",
+    "seller_tax_id": "989-76-2310",
+    "client_tax_id": "918-83-5577",
+    "seller_iban": "GB64HCMB38220199023910",
+    "net_total": 1759.82,
+    "vat_amount": 175.98,
+    "total": 1935.8,
+    "line_items": [
+      {
+        "description": "SONY Playstation2 Slim Console set \" SCPH-90000 / White \"/ TESTED Working 11192",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 90.0,
+        "net_worth": 270.0,
+        "vat_rate": 10,
+        "gross_worth": 297.0
+      },
+      {
+        "description": "Nintendo 64 N64 Console Black Japan Tested Working NUSHA",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 49.99,
+        "net_worth": 249.95,
+        "vat_rate": 10,
+        "gross_worth": 274.95
+      },
+      {
+        "description": "Sony PlayStation 4 500GB Console - 8 Games BUNDLE (1)Controller GTAV, METAL GEAR",
+        "quantity": 2.0,
+        "unit": "each",
+        "net_price": 239.99,
+        "net_worth": 479.98,
+        "vat_rate": 10,
+        "gross_worth": 527.98
+      },
+      {
+        "description": "Sega Saturn Console Gray HST-3200 HST-3210 Japanese",
+        "quantity": 3.0,
+        "unit": "each",
+        "net_price": 119.98,
+        "net_worth": 359.94,
+        "vat_rate": 10,
+        "gross_worth": 395.93
+      },
+      {
+        "description": "Nintendo Wii U Console Deluxe/Handheld Bundle",
+        "quantity": 5.0,
+        "unit": "each",
+        "net_price": 79.99,
+        "net_worth": 399.95,
+        "vat_rate": 10,
+        "gross_worth": 439.95
+      }
+    ],
+    "vendor": "Harvey-Bell",
+    "vendor_address": "2289 Jacobs Orchard, West Amanda, MN 41051",
+    "client": "Vazquez Inc",
+    "client_address": "6424 Terry Cliff, New Jacob, RI 57421",
+    "currency": "USD",
+    "vat_rate": 10,
+    "due_date": null,
+    "line_items_complete": true,
+    "labels_source": "ocr_tesseract_psm6_xsplit"
+  }
+]

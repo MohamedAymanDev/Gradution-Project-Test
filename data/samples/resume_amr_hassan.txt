@@ -1,0 +1,22 @@
+Amr Hassan
+Machine Learning Engineer
+Cairo, Egypt | amr.hassan@example.com | +20 100 234 5678
+
+Summary
+Machine learning engineer with 4 years of experience building document
+processing and retrieval systems in production.
+
+Experience
+Senior ML Engineer, Nile Analytics — 2023 - Present
+  Built invoice extraction pipelines with PyTorch and FastAPI.
+Machine Learning Engineer, Cairo Data Lab — 2021 - 2023
+  Trained OCR models and deployed them with Docker on AWS.
+
+Skills
+Python, PyTorch, FastAPI, Docker, AWS, SQL, LangChain, OpenCV, Git
+
+Education
+B.Sc. in Computer Science, Benha University, 2021
+
+Languages
+Arabic, English

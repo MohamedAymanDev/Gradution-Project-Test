@@ -1,0 +1,12 @@
+{"id":"inv-01","task":"extraction","fields":{"vendor":"Acme Supplies","total_amount":"1,500.00","currency":"usd","date":"2026-02-01"}}
+{"id":"inv-02","task":"extraction","fields":{"vendor":"Nile Logistics","total_amount":240.5,"currency":"EGP"}}
+{"id":"cv-01","task":"extraction","fields":{"name":"Sara Adel","contact.email":"sara@example.com","skills":["python"]}}
+{"id":"doc-01","task":"classification","label":"invoice"}
+{"id":"doc-02","task":"classification","label":"cv"}
+{"id":"doc-03","task":"classification","label":"cv"}
+{"id":"doc-04","task":"classification","label":"email"}
+{"id":"q-01","task":"retrieval","retrieved":["finance_01_invoice_approval.txt","hr_01_leave_attendance.txt"],"levels":[2,1]}
+{"id":"q-02","task":"retrieval","retrieved":["hr_02_recruitment_onboarding.txt","hr_01_leave_attendance.txt"],"levels":[1,1]}
+{"id":"q-03","task":"retrieval","retrieved":["finance_04_executive_budget_audit.txt"],"levels":[3]}
+{"id":"a-01","task":"answer","answer":"Travel is capped at USD 500 per trip [finance_02].","sources":["finance_02_travel_expenses.txt"]}
+{"id":"a-02","task":"answer","answer":"Not found in the documents.","sources":[]}

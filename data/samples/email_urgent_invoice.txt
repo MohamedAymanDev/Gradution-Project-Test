@@ -1,0 +1,12 @@
+From: billing@delta-print.com
+To: finance@agentica-demo.com
+Subject: URGENT: Invoice INV-8821 payment overdue
+
+Dear Finance Team,
+
+This is a final notice. Invoice INV-8821 for EGP 42,500.00 was due on
+2026-11-30 and is now overdue. Please confirm payment today to avoid
+service suspension.
+
+Regards,
+Delta Print Billing
